@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Purtill Plumbing | Plumbing in Orchard Park, NY</title>
+  <style>
+    :root {
+      --primary: #0f2942;
+      --primary-dark: #091a2b;
+      --accent: #f59e0b;
+      --accent-hover: #d97706;
+      --tint: #f0f6fc;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+    /* Subtle redesign preview banner */
+    .preview-banner {
+      background: #0b1220;
+      color: #cbd5e1;
+      font-size: 13px;
+      text-align: center;
+      padding: 8px 16px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .preview-banner strong { color: #fff; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 70px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+    .brand small { font-size: 0.72rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+    .nav-links { display: flex; align-items: center; gap: 24px; font-size: 0.95rem; font-weight: 500; color: var(--muted); }
+    .nav-links a:hover { color: var(--primary); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-weight: 700;
+      border-radius: 10px;
+      padding: 11px 18px;
+      font-size: 0.95rem;
+      transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-accent { background: var(--accent); color: #fff; box-shadow: 0 6px 18px rgba(0,0,0,0.14); }
+    .btn-accent:hover { background: var(--accent-hover); }
+    .btn-outline { background: rgba(255,255,255,0.1); color: #fff; border: 1.5px solid rgba(255,255,255,0.35); }
+    .btn-outline:hover { background: rgba(255,255,255,0.18); }
+    .btn-lg { padding: 14px 24px; font-size: 1rem; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #fff;
+      padding: 72px 0 68px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -120px;
+      top: -120px;
+      width: 420px;
+      height: 420px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,0.09) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.95fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .location-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.12;
+      margin: 0 0 16px;
+      letter-spacing: -0.025em;
+    }
+    .hero p.lead {
+      font-size: 1.1rem;
+      color: rgba(255,255,255,0.88);
+      margin: 0 0 28px;
+      max-width: 560px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 16px;
+      padding: 26px;
+      backdrop-filter: blur(6px);
+    }
+    .hero-card h2 { font-size: 1.15rem; margin: 0 0 14px; color: #fff; }
+    .trust-list { display: grid; gap: 12px; }
+    .trust-item { display: flex; align-items: center; gap: 10px; font-size: 0.96rem; color: rgba(255,255,255,0.92); }
+    .trust-item .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+
+    /* Sections */
+    .section { padding: 68px 0; }
+    .section-alt { background: var(--tint); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .section h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      margin: 0 0 10px;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+    .section-sub { color: var(--muted); max-width: 640px; margin: 0 0 32px; font-size: 1.02rem; }
+
+    /* Cards */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    .card-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--tint);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.08rem; color: var(--primary); }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+
+    /* Reviews */
+    .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
+    .review-card {
+      margin: 0;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .stars { color: #f59e0b; letter-spacing: 2px; font-size: 1rem; margin-bottom: 8px; }
+    .review-card p { margin: 0 0 12px; color: var(--ink); font-size: 0.95rem; }
+    .review-card footer { color: var(--muted); font-size: 0.86rem; font-weight: 600; }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .contact-meta {
+      display: grid;
+      gap: 12px;
+      margin-top: 20px;
+      padding: 20px;
+      background: var(--tint);
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      font-size: 0.96rem;
+    }
+    .contact-meta a { color: var(--primary); font-weight: 700; }
+    .form-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    .form-row { margin-bottom: 14px; }
+    .form-row label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 6px; color: var(--ink); }
+    .form-row input, .form-row textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 9px;
+      border: 1px solid #cbd5e1;
+      font: inherit;
+      font-size: 0.95rem;
+    }
+    .form-row input:focus, .form-row textarea:focus {
+      outline: 2px solid var(--accent);
+      border-color: transparent;
+    }
+    .form-note { font-size: 0.82rem; color: var(--muted); margin-top: 10px; }
+    .form-success {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--primary-dark);
+      color: rgba(255,255,255,0.75);
+      padding: 36px 0 88px;
+      font-size: 0.9rem;
+    }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
+
+    /* Sticky mobile CTA bar */
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      z-index: 60;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      padding: 10px 14px;
+      gap: 10px;
+      box-shadow: 0 -6px 20px rgba(0,0,0,0.08);
+    }
+    .mobile-bar a {
+      flex: 1;
+      text-align: center;
+      padding: 12px 10px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+    .mb-call { background: var(--accent); color: #fff; }
+    .mb-quote { background: var(--primary); color: #fff; }
+
+    @media (max-width: 820px) {
+      .nav-links { display: none; }
+      .hero { padding: 48px 0 46px; }
+      .hero-grid, .contact-grid { grid-template-columns: 1fr; }
+      .mobile-bar { display: flex; }
+    }
+    @media (min-width: 821px) {
+      .site-footer { padding-bottom: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="preview-banner">
+    Free Website Modernization Concept for <strong>Purtill Plumbing</strong> &middot; Prepared locally in Western NY by Nick Messer
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span>Purtill Plumbing</span>
+        <small>Orchard Park, NY &middot; Plumbing</small>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Free Estimate</a>
+      </nav>
+      <a class="btn btn-accent" href="tel:7166621678">Call (716) 662-1678</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="location-pill">Serving Buffalo, Orchard Park, Amherst &amp; Western NY</div>
+          <h1>Family-Owned Buffalo Plumbers Since 2010</h1>
+          <p class="lead">Fast, professional plumbing for homes and businesses across Western New York — from emergency repairs and sump pumps to water heaters, remodels, and new construction.</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent btn-lg" href="tel:7166621678">Call Now: (716) 662-1678</a>
+            <a class="btn btn-outline btn-lg" href="#contact">Request a Free Estimate</a>
+          </div>
+        </div>
+        <aside class="hero-card">
+          <h2>Why Local Homeowners Choose Purtill Plumbing</h2>
+          <div class="trust-list">
+            <div class="trust-item"><span class="dot"></span><span>Family owned and operated since 2010</span></div>
+<div class="trust-item"><span class="dot"></span><span>Residential, commercial, industrial &amp; new construction</span></div>
+<div class="trust-item"><span class="dot"></span><span>Emergency plumbing for burst pipes and sump failures</span></div>
+<div class="trust-item"><span class="dot"></span><span>Serving Buffalo and communities across Western New York</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <span class="eyebrow">What We Do</span>
+        <h2>Our Plumbing Services</h2>
+        <p class="section-sub">Quality workmanship and clear communication for homes and businesses across Buffalo, Orchard Park, Amherst &amp; Western NY.</p>
+        <div class="cards-grid">
+          <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <h3>General Plumbing</h3>
+              <p>Repair, maintenance, and installation for homes and businesses.</p>
+            </article>
+<article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <h3>Emergency Plumbing</h3>
+              <p>Burst pipes, water heater failure, sump failure and more.</p>
+            </article>
+<article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <h3>Drain Cleaning</h3>
+              <p>Clearing clogged drains and sewer line cleaning.</p>
+            </article>
+<article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <h3>Water Heaters</h3>
+              <p>Tank and tankless water heater repair, maintenance, and installation.</p>
+            </article>
+<article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <h3>Kitchen &amp; Bath Remodeling</h3>
+              <p>Upgrading plumbing fixtures — sink, shower, tubs and toilets.</p>
+            </article>
+<article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <h3>Sewer &amp; Gas Lines</h3>
+              <p>Sewer camera inspection and repair; gas line inspection, repair, and installation.</p>
+            </article>
+<article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <h3>Faucet &amp; Toilet Repair</h3>
+              <p>Sink, shower, outdoor spigot, toilet repair and installation.</p>
+            </article>
+<article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </div>
+              <h3>Sump Pumps</h3>
+              <p>Repair, installation, and water-powered backup pumps.</p>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <section id="about" class="section">
+      <div class="container contact-grid" id="contact">
+        <div>
+          <span class="eyebrow">Local &amp; Reliable</span>
+          <h2>Get in Touch with Purtill Plumbing</h2>
+          <p class="section-sub" style="margin-bottom: 16px;">Since 2010, Purtill Plumbing has established itself as trusted plumbers in the Buffalo area, offering general plumbing from new construction to sump pump failures. The family-run business is built on integrity, dependability, and quality craftsmanship across Western New York.</p>
+          <div class="contact-meta">
+            <div><strong>Phone:</strong> <a href="tel:7166621678">(716) 662-1678</a></div>
+<div><strong>Address:</strong> 3959 N Buffalo Street, Orchard Park, NY 14127</div>
+<div><strong>Service Area:</strong> Buffalo, Orchard Park, Amherst &amp; Western NY</div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3 style="margin:0 0 6px; color:var(--primary); font-size:1.25rem;">Request a Fast Estimate</h3>
+          <p style="margin:0 0 18px; color:var(--muted); font-size:0.92rem;">Tell us what you need help with and we&rsquo;ll follow up promptly.</p>
+          <form id="quoteForm">
+            <div class="form-row">
+              <label for="qname">Your Name</label>
+              <input id="qname" name="name" type="text" required placeholder="Jane Smith" />
+            </div>
+            <div class="form-row">
+              <label for="qphone">Phone Number</label>
+              <input id="qphone" name="phone" type="tel" required placeholder="(716) 555-0199" />
+            </div>
+            <div class="form-row">
+              <label for="qdetails">How can we help?</label>
+              <textarea id="qdetails" name="details" rows="3" required placeholder="Briefly describe the job or issue..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent" style="width:100%;">Send Estimate Request</button>
+            <p class="form-note">Concept preview: on launch, this form delivers leads directly to your email &amp; phone.</p>
+            <div id="formSuccess" class="form-success">Demo submitted! On your live site, this request goes straight to Purtill Plumbing.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>Purtill Plumbing</strong> &middot; Buffalo, Orchard Park, Amherst &amp; Western NY</div>
+      <div>Preview concept prepared by Nick Messer (WNY)</div>
+    </div>
+  </footer>
+
+  
+    <div class="mobile-bar">
+      <a class="mb-call" href="tel:7166621678">Call (716) 662-1678</a>
+      <a class="mb-quote" href="#contact">Free Estimate</a>
+    </div>
+
+  <script>
+    document.getElementById('quoteForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('formSuccess').style.display = 'block';
+      this.reset();
+    });
+  </script>
+</body>
+</html>

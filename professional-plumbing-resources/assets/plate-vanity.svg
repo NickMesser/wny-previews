@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600" role="img" aria-labelledby="t d">
+  <title id="t">Plate I — under the vanity</title>
+  <desc id="d">Technical line drawing of a vessel sink and faucet with supply stops, tailpiece, P-trap and trap arm.</desc>
+  <defs>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#121110" stroke-width="1" stroke-opacity=".35"/>
+    </pattern>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#121110" stroke-opacity=".06" stroke-width="1"/>
+    </pattern>
+    <pattern id="braid" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <rect width="6" height="6" fill="#d9c9a5"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#121110" stroke-opacity=".45" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+
+  <!-- plate ground -->
+  <rect x="0.5" y="0.5" width="479" height="599" fill="#F8F4EC" stroke="#121110" stroke-opacity=".34"/>
+  <rect x="16" y="16" width="448" height="476" fill="url(#grid)"/>
+  <!-- corner ticks -->
+  <g stroke="#121110" stroke-width="1.2" fill="none">
+    <path d="M16 34V16H34M446 16H464V34M464 474V492H446M34 492H16V474"/>
+  </g>
+
+  <!-- wall section -->
+  <rect x="400" y="16" width="64" height="476" fill="url(#hatch)"/>
+  <line x1="400" y1="16" x2="400" y2="492" stroke="#121110" stroke-width="1.6"/>
+
+  <!-- counter slab -->
+  <rect x="44" y="214" width="356" height="22" fill="#E9E1D2" stroke="#121110" stroke-width="1.6"/>
+  <!-- floating vanity box (dashed) -->
+  <path d="M56 236V420H400" fill="none" stroke="#121110" stroke-width="1.2" stroke-dasharray="5 5" stroke-opacity=".55"/>
+
+  <!-- vessel sink -->
+  <path d="M104 150H316C312 194 276 214 210 214C144 214 108 194 104 150Z" fill="#FBF9F4" stroke="#121110" stroke-width="1.8"/>
+  <path d="M112 150C130 160 290 160 308 150" fill="none" stroke="#121110" stroke-width="1" stroke-opacity=".5"/>
+
+  <!-- faucet -->
+  <g stroke="#121110" stroke-width="1.6">
+    <rect x="326" y="96" width="16" height="118" fill="#B98A3E"/>
+    <path d="M334 100C334 66 312 58 284 58H244V74H284C302 74 318 80 318 100Z" fill="#B98A3E" stroke-linejoin="round"/>
+    <rect x="240" y="74" width="12" height="10" fill="#B98A3E"/>
+    <path d="M342 118H368V128H342Z" fill="#B98A3E"/>
+  </g>
+  <!-- flow -->
+  <path d="M246 88V140" stroke="#121110" stroke-opacity=".3" stroke-width="1" stroke-dasharray="2 5"/>
+
+  <!-- tailpiece + P-trap + trap arm : outlined pipe -->
+  <path d="M210 214V372a32 32 0 0 0 64 0v-12a14 14 0 0 1 14-14H400" fill="none" stroke="#121110" stroke-width="17" stroke-linejoin="round"/>
+  <path d="M210 214V372a32 32 0 0 0 64 0v-12a14 14 0 0 1 14-14H400" fill="none" stroke="#B98A3E" stroke-width="12.5" stroke-linejoin="round"/>
+  <!-- slip nuts -->
+  <g fill="#121110">
+    <rect x="198" y="250" width="24" height="9" rx="1"/>
+    <rect x="198" y="330" width="24" height="9" rx="1"/>
+    <rect x="262" y="350" width="24" height="9" rx="1"/>
+    <rect x="384" y="334" width="9" height="24" rx="1"/>
+  </g>
+  <!-- escutcheon -->
+  <rect x="396" y="326" width="8" height="40" fill="#F8F4EC" stroke="#121110" stroke-width="1.4"/>
+
+  <!-- supply stops + braided risers -->
+  <path d="M372 440C372 360 342 300 336 236" fill="none" stroke="#121110" stroke-width="7"/>
+  <path d="M372 440C372 360 342 300 336 236" fill="none" stroke="url(#braid)" stroke-width="5"/>
+  <path d="M352 462C352 380 330 300 330 236" fill="none" stroke="#121110" stroke-width="7"/>
+  <path d="M352 462C352 380 330 300 330 236" fill="none" stroke="url(#braid)" stroke-width="5"/>
+  <g stroke="#121110" stroke-width="1.5" fill="#B98A3E">
+    <rect x="378" y="432" width="22" height="14"/>
+    <circle cx="372" cy="439" r="9"/>
+    <rect x="364" y="420" width="16" height="8" rx="3" fill="#121110"/>
+    <rect x="358" y="455" width="42" height="14"/>
+    <circle cx="352" cy="462" r="9"/>
+    <rect x="344" y="472" width="16" height="8" rx="3" fill="#121110"/>
+  </g>
+
+  <!-- dimension line -->
+  <g stroke="#121110" stroke-width="1" stroke-opacity=".7">
+    <line x1="30" y1="214" x2="30" y2="346"/>
+    <line x1="24" y1="214" x2="36" y2="214"/>
+    <line x1="24" y1="346" x2="36" y2="346"/>
+    <line x1="36" y1="346" x2="196" y2="346" stroke-dasharray="3 4" stroke-opacity=".45"/>
+  </g>
+
+  <!-- callouts -->
+  <g font-family="DM Mono, ui-monospace, monospace" font-size="11" text-anchor="middle">
+    <g stroke="#121110" stroke-width="1">
+      <line x1="372" y1="439" x2="318" y2="410"/>
+      <line x1="210" y1="290" x2="150" y2="290"/>
+      <line x1="242" y1="402" x2="160" y2="440"/>
+      <line x1="300" y1="340" x2="300" y2="292"/>
+    </g>
+    <g fill="#121110"><circle cx="308" cy="405" r="11"/><circle cx="140" cy="290" r="11"/><circle cx="150" cy="445" r="11"/><circle cx="300" cy="282" r="11"/></g>
+    <g fill="#F3EEE4"><text x="308" y="409">1</text><text x="140" y="294">2</text><text x="150" y="449">3</text><text x="300" y="286">4</text></g>
+  </g>
+
+  <!-- legend -->
+  <line x1="16" y1="508" x2="464" y2="508" stroke="#121110" stroke-opacity=".34"/>
+  <g font-family="DM Mono, ui-monospace, monospace" font-size="11.5" fill="#121110" letter-spacing=".6">
+    <text x="20" y="534">1  SUPPLY STOPS + RISERS</text>
+    <text x="250" y="534">2  TAILPIECE</text>
+    <text x="20" y="558">3  P-TRAP</text>
+    <text x="250" y="558">4  TRAP ARM TO WALL</text>
+    <text x="20" y="584" fill="#7C561A">PLATE I — UNDER THE VANITY</text>
+    <text x="460" y="584" text-anchor="end" fill-opacity=".55">PPR · CHEEKTOWAGA</text>
+  </g>
+</svg>

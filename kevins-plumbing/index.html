@@ -1,468 +1,1051 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="robots" content="noindex, nofollow" />
-  <title>Kevin&#x27;s Plumbing &amp; Heating | Plumbing &Amp; Heating in Amherst, NY</title>
-  <style>
-    :root {
-      --primary: #1e3a5f;
-      --primary-dark: #10243d;
-      --accent: #0284c7;
-      --accent-hover: #0369a1;
-      --tint: #f0f9ff;
-      --ink: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --white: #ffffff;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      color: var(--ink);
-      background: var(--white);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" /> <!-- Flip to index, follow on live domain launch -->
+<title>Kevin's Plumbing &amp; Heating | Veteran-Owned Plumber &amp; Trenchless Sewer Repair in Amherst, NY</title>
+<meta name="description" content="U.S. Air Force veteran-owned plumber in Amherst, NY. C.I.P.P. trenchless sewer lining, drain cleaning, water heaters, curb box &amp; water line repair, yard drainage and sump pumps across Buffalo &amp; WNY. Licensed &amp; insured. Free estimates: (716) 868-9818." />
+<meta name="theme-color" content="#1b2a3a" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Kevin's Plumbing &amp; Heating" />
+<meta property="og:title" content="Kevin's Plumbing &amp; Heating — Veteran-Owned Plumbers in Amherst &amp; Buffalo, NY" />
+<meta property="og:description" content="Trenchless C.I.P.P. sewer lining, drainage, water heaters and full residential plumbing from a U.S. Air Force veteran-owned, family-operated WNY business. Free estimates." />
+<meta property="og:image" content="assets/photo-2-web.jpg" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="geo.region" content="US-NY" />
+<meta name="geo.placename" content="Amherst" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M18 4h28l16 16v24L46 60H18L2 44V20z' fill='%231b2a3a'/%3E%3Cpath d='M32 15l4.4 9.6 10.4 1.1-7.8 7 2.2 10.3L32 37.8 22.8 43l2.2-10.3-7.8-7 10.4-1.1z' fill='%23c9a35b'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-    /* Subtle redesign preview banner */
-    .preview-banner {
-      background: #0b1220;
-      color: #cbd5e1;
-      font-size: 13px;
-      text-align: center;
-      padding: 8px 16px;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Plumber",
+      "@id": "#business",
+      "name": "Kevin's Plumbing & Heating",
+      "alternateName": "Kevin's Plumbing",
+      "description": "U.S. Air Force veteran-owned, family-operated residential plumbing business in Amherst, NY specializing in trenchless sewer repair (C.I.P.P. lining) and drainage services across Buffalo and Western New York.",
+      "slogan": "Veteran-Owned Plumbers Serving Amherst & Buffalo",
+      "telephone": "(716) 868-9818",
+      "image": "assets/logo.jpg",
+      "logo": "assets/logo.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "140 Irwin Place",
+        "addressLocality": "Amherst",
+        "addressRegion": "NY",
+        "postalCode": "14228",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "16:00"
+        }
+      ],
+      "areaServed": [
+        {"@type": "City", "name": "Amherst, NY"},
+        {"@type": "City", "name": "Buffalo, NY"},
+        {"@type": "City", "name": "Cheektowaga, NY"},
+        {"@type": "City", "name": "Tonawanda, NY"},
+        {"@type": "City", "name": "Williamsville, NY"},
+        {"@type": "City", "name": "Depew, NY"},
+        {"@type": "City", "name": "West Seneca, NY"},
+        {"@type": "City", "name": "Orchard Park, NY"},
+        {"@type": "City", "name": "Hamburg, NY"},
+        {"@type": "City", "name": "Lackawanna, NY"},
+        {"@type": "City", "name": "Clarence, NY"},
+        {"@type": "City", "name": "Wheatfield, NY"},
+        {"@type": "AdministrativeArea", "name": "Western New York"}
+      ],
+      "knowsAbout": ["C.I.P.P. trenchless sewer lining", "Sewer repair", "Drain cleaning", "Water heaters", "Curb box repair", "Yard drainage", "Sump pumps"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Plumbing Services",
+        "itemListElement": [
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Drain Cleaning & Clog Removal", "description": "Professional drain cleaning using advanced tools to clear grease, debris, and buildup."}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Sewer Repair & C.I.P.P. Trenchless Lining", "description": "Sewer line repair, replacement, and C.I.P.P. trenchless lining with minimal excavation."}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Water Heater Repair & Installation", "description": "Traditional tank and modern tankless systems matched to your home and budget."}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Water Line & Curb Box Repair", "description": "Underground water line repair and curb box service throughout WNY."}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Yard Drainage & Sump Pumps", "description": "Custom yard drainage and basement water prevention to protect your foundation."}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Residential Plumbing", "description": "Leaky faucets, repairs, and complete plumbing system service for local homeowners."}}
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is C.I.P.P. trenchless sewer lining, and why do Amherst homeowners choose it?",
+          "acceptedAnswer": {"@type": "Answer", "text": "C.I.P.P. (cured-in-place pipe) lining repairs a damaged sewer line from the inside. A resin-saturated liner is placed inside the existing pipe and cured in place, forming a new seamless pipe within the old one. Because it needs minimal excavation, Amherst and Buffalo-area homeowners choose it to avoid tearing up driveways, lawns, landscaping and walkways. Kevin's Plumbing specializes in trenchless sewer repairs — call (716) 868-9818 for a free estimate."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do you repair curb boxes and underground water lines in WNY?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Kevin's Plumbing provides underground water line repair and curb box service throughout Western New York, including Amherst, Buffalo, Cheektowaga and Tonawanda. The curb box is the access point for the shut-off valve on your water service line, usually near the street."}
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help with yard drainage and sump pumps during WNY thaws and heavy rain?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Kevin's Plumbing designs custom yard drainage and provides sump pump service for basement water prevention, helping protect your foundation when Western New York snowmelt and heavy spring rain saturate the ground."}
+        },
+        {
+          "@type": "Question",
+          "name": "Are estimates free, and do you offer evening or weekend appointments?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Estimates are free. Regular hours are Monday through Friday, 8:00 am to 4:00 pm, and evening and weekend appointments are available by appointment. Call (716) 868-9818 to schedule."}
+        },
+        {
+          "@type": "Question",
+          "name": "Which Western New York towns does Kevin's Plumbing serve?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Kevin's Plumbing is based at 140 Irwin Place in Amherst, NY and serves Buffalo, Amherst, Cheektowaga, Tonawanda and surrounding Western New York communities, including Williamsville, Depew, West Seneca, Orchard Park, Hamburg, Lackawanna, Clarence and Wheatfield."}
+        }
+      ]
     }
-    .preview-banner strong { color: #fff; }
+  ]
+}
+</script>
 
-    /* Header */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(255,255,255,0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border);
-    }
-    .header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      min-height: 70px;
-    }
-    .brand {
-      font-weight: 800;
-      font-size: 1.15rem;
-      color: var(--primary);
-      letter-spacing: -0.02em;
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-    }
-    .brand small { font-size: 0.72rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
-    .nav-links { display: flex; align-items: center; gap: 24px; font-size: 0.95rem; font-weight: 500; color: var(--muted); }
-    .nav-links a:hover { color: var(--primary); }
+<style>
+:root{
+  --steel-950:#101a24;
+  --steel-900:#16232f;
+  --steel-850:#1b2a3a;
+  --steel-800:#213447;
+  --steel-700:#2d455c;
+  --steel-600:#3e5c77;
+  --steel-400:#7f98ad;
+  --steel-200:#c5d1db;
+  --paper:#f6f3ec;
+  --paper-2:#eee8dc;
+  --paper-3:#e4dccb;
+  --white:#fffdf9;
+  --brass:#b8914a;
+  --brass-hi:#d6b26b;
+  --brass-lo:#8c6a2c;
+  --ink:#172431;
+  --ink-2:#3d4c5a;
+  --ink-3:#66737f;
+  --line:rgba(23,36,49,.12);
+  --shadow-lg:0 30px 60px -20px rgba(16,26,36,.45),0 12px 24px -12px rgba(16,26,36,.25);
+  --shadow-md:0 14px 30px -14px rgba(16,26,36,.28);
+  --display:'Outfit',system-ui,sans-serif;
+  --body:'Inter',system-ui,sans-serif;
+  --wrap:1240px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.08;letter-spacing:-.02em;margin:0;color:var(--ink);text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-lo)}
+.eyebrow::before{content:"";width:28px;height:2px;background:linear-gradient(90deg,var(--brass),var(--brass-hi))}
+.on-dark .eyebrow{color:var(--brass-hi)}
+.section-title{font-size:clamp(32px,3.6vw,48px);font-weight:700;margin-top:14px}
+.lede{font-size:18px;color:var(--ink-2);max-width:620px;margin-top:16px}
 
-    /* Buttons */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      font-weight: 700;
-      border-radius: 10px;
-      padding: 11px 18px;
-      font-size: 0.95rem;
-      transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
-      cursor: pointer;
-      border: none;
-    }
-    .btn:hover { transform: translateY(-1px); }
-    .btn-accent { background: var(--accent); color: #fff; box-shadow: 0 6px 18px rgba(0,0,0,0.14); }
-    .btn-accent:hover { background: var(--accent-hover); }
-    .btn-outline { background: rgba(255,255,255,0.1); color: #fff; border: 1.5px solid rgba(255,255,255,0.35); }
-    .btn-outline:hover { background: rgba(255,255,255,0.18); }
-    .btn-lg { padding: 14px 24px; font-size: 1rem; }
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:.01em;text-decoration:none;border-radius:10px;padding:15px 24px;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background .2s ease;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-brass{background:linear-gradient(180deg,var(--brass-hi),var(--brass) 55%,#a7813d);color:#1a1408;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 10px 22px -10px rgba(140,106,44,.8)}
+.btn-brass:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 16px 28px -12px rgba(140,106,44,.9)}
+.btn-steel{background:var(--steel-850);color:var(--paper);box-shadow:0 10px 22px -12px rgba(16,26,36,.8)}
+.btn-steel:hover{background:var(--steel-800);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px rgba(23,36,49,.28)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink);transform:translateY(-2px)}
+.btn-ghost-light{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 1.5px rgba(246,243,236,.35)}
+.btn-ghost-light:hover{box-shadow:inset 0 0 0 1.5px var(--paper)}
 
-    /* Hero */
-    .hero {
-      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
-      color: #fff;
-      padding: 72px 0 68px;
-      position: relative;
-      overflow: hidden;
-    }
-    .hero::after {
-      content: "";
-      position: absolute;
-      right: -120px;
-      top: -120px;
-      width: 420px;
-      height: 420px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(255,255,255,0.09) 0%, transparent 70%);
-      pointer-events: none;
-    }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.35fr 0.95fr;
-      gap: 40px;
-      align-items: center;
-    }
-    .location-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(255,255,255,0.12);
-      border: 1px solid rgba(255,255,255,0.2);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 18px;
-    }
-    .hero h1 {
-      font-size: clamp(2rem, 4vw, 3rem);
-      line-height: 1.12;
-      margin: 0 0 16px;
-      letter-spacing: -0.025em;
-    }
-    .hero p.lead {
-      font-size: 1.1rem;
-      color: rgba(255,255,255,0.88);
-      margin: 0 0 28px;
-      max-width: 560px;
-    }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .hero-card {
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.18);
-      border-radius: 16px;
-      padding: 26px;
-      backdrop-filter: blur(6px);
-    }
-    .hero-card h2 { font-size: 1.15rem; margin: 0 0 14px; color: #fff; }
-    .trust-list { display: grid; gap: 12px; }
-    .trust-item { display: flex; align-items: center; gap: 10px; font-size: 0.96rem; color: rgba(255,255,255,0.92); }
-    .trust-item .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+/* Concept banner */
+.concept{background:var(--steel-950);color:var(--steel-200);font-size:12.5px;letter-spacing:.04em;text-align:center;padding:8px 16px}
+.concept b{color:var(--brass-hi);font-weight:600}
 
-    /* Sections */
-    .section { padding: 68px 0; }
-    .section-alt { background: var(--tint); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    .section h2 {
-      font-size: clamp(1.6rem, 3vw, 2.2rem);
-      margin: 0 0 10px;
-      color: var(--primary);
-      letter-spacing: -0.02em;
-    }
-    .section-sub { color: var(--muted); max-width: 640px; margin: 0 0 32px; font-size: 1.02rem; }
+/* Header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(246,243,236,.92);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line);transition:box-shadow .25s}
+.site-header.scrolled{box-shadow:0 10px 30px -18px rgba(16,26,36,.35)}
+.nav{display:flex;align-items:center;gap:28px;height:80px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;flex:none}
+.brand img{height:56px;width:auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.1;padding-left:14px;border-left:1px solid var(--line)}
+.brand-text strong{font-family:var(--display);font-size:19px;font-weight:700;letter-spacing:-.01em}
+.brand-text span{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-lo);font-weight:600;margin-top:4px}
+.nav-links{display:flex;gap:26px;margin:0 0 0 auto;list-style:none;padding:0}
+.nav-links a{text-decoration:none;font-weight:500;font-size:15px;color:var(--ink-2);position:relative;padding:6px 0}
+.nav-links a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--brass);transition:right .25s}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{right:0}
+.nav-call{display:flex;align-items:center;gap:12px;text-decoration:none;background:var(--steel-850);color:var(--paper);padding:10px 18px 10px 12px;border-radius:12px;transition:background .2s,transform .2s}
+.nav-call:hover{background:var(--steel-800);transform:translateY(-1px)}
+.nav-call .ico{width:36px;height:36px;border-radius:9px;background:linear-gradient(180deg,var(--brass-hi),var(--brass));display:grid;place-items:center;color:#1a1408}
+.nav-call .ico svg{width:18px;height:18px}
+.nav-call small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--steel-200);line-height:1.2}
+.nav-call strong{display:block;font-family:var(--display);font-size:18px;font-weight:700;letter-spacing:.01em;line-height:1.2}
 
-    /* Cards */
-    .cards-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-    }
-    .card {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 24px;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
-    }
-    .card-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      background: var(--tint);
-      color: var(--primary);
-      display: grid;
-      place-items: center;
-      margin-bottom: 14px;
-    }
-    .card h3 { margin: 0 0 8px; font-size: 1.08rem; color: var(--primary); }
-    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:44px 0 64px;background:
+  radial-gradient(900px 500px at 8% 0%,rgba(214,178,107,.16),transparent 60%),
+  linear-gradient(180deg,var(--paper),var(--paper-2));}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(23,36,49,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(23,36,49,.045) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(90deg,#000 0%,rgba(0,0,0,.5) 45%,transparent 62%);-webkit-mask-image:linear-gradient(90deg,#000 0%,rgba(0,0,0,.5) 45%,transparent 62%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.18fr .82fr;gap:52px;align-items:center}
+.vet-badge{display:inline-flex;align-items:center;gap:12px;padding:7px 16px 7px 7px;border-radius:999px;background:var(--white);box-shadow:0 0 0 1px rgba(184,145,74,.35),0 8px 20px -12px rgba(16,26,36,.35);font-size:13.5px;font-weight:600;color:var(--ink-2)}
+.vet-badge .roundel{width:32px;height:32px;flex:none}
+.vet-badge .sep{color:var(--brass);margin:0 2px}
+.hero h1{font-size:clamp(40px,3.75vw,54px);font-weight:800;margin-top:22px;letter-spacing:-.03em;line-height:1.04;max-width:700px}
+.hero h1 .accent{color:var(--steel-700);position:relative;white-space:nowrap}
+.hero h1 .accent::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.14em;background:linear-gradient(90deg,var(--brass-hi),rgba(214,178,107,.25));z-index:-1;border-radius:2px}
+.hero .sub{font-size:18.5px;color:var(--ink-2);margin-top:20px;max-width:580px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero-ctas .btn{padding:17px 26px;font-size:18px}
+.hero-proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 26px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line);max-width:660px}
+.hero-proof div{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:500;color:var(--ink-2)}
+.hero-proof svg{width:20px;height:20px;flex:none;color:var(--brass)}
 
-    /* Reviews */
-    .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
-    .review-card {
-      margin: 0;
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 22px;
-    }
-    .stars { color: #f59e0b; letter-spacing: 2px; font-size: 1rem; margin-bottom: 8px; }
-    .review-card p { margin: 0 0 12px; color: var(--ink); font-size: 0.95rem; }
-    .review-card footer { color: var(--muted); font-size: 0.86rem; font-weight: 600; }
+.hero-visual{position:relative;border-radius:22px;min-height:600px;overflow:hidden;background:var(--steel-900);box-shadow:var(--shadow-lg);display:flex;align-items:flex-end;padding:28px}
+.hero-visual .bg{position:absolute;inset:0;background:url("assets/photo-1-web.jpg") center/cover no-repeat;filter:saturate(.75) contrast(1.05)}
+.hero-visual::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,35,47,.55) 0%,rgba(22,35,47,.35) 30%,rgba(16,26,36,.92) 75%);z-index:1}
+.hero-visual .stamp{position:absolute;top:26px;left:28px;right:28px;z-index:2;display:flex;align-items:center;justify-content:space-between;color:var(--paper)}
+.hero-visual .stamp{justify-content:flex-start}
+.hero-visual .stamp .tag{display:inline-flex;align-items:center;gap:12px;padding:8px 18px 8px 8px;border-radius:999px;background:rgba(16,26,36,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(214,178,107,.45),0 10px 24px -10px rgba(0,0,0,.6);font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--paper);line-height:1.2}
+.hero-visual .stamp .tag svg{width:30px;height:30px;flex:none}
+.hero-visual .stamp .tag b{color:var(--brass-hi);font-weight:600}
 
-    /* Contact */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 36px;
-      align-items: start;
-    }
-    .contact-meta {
-      display: grid;
-      gap: 12px;
-      margin-top: 20px;
-      padding: 20px;
-      background: var(--tint);
-      border-radius: 14px;
-      border: 1px solid var(--border);
-      font-size: 0.96rem;
-    }
-    .contact-meta a { color: var(--primary); font-weight: 700; }
-    .form-card {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px;
-      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
-    }
-    .form-row { margin-bottom: 14px; }
-    .form-row label { display: block; font-size: 0.88rem; font-weight: 600; margin-bottom: 6px; color: var(--ink); }
-    .form-row input, .form-row textarea {
-      width: 100%;
-      padding: 11px 13px;
-      border-radius: 9px;
-      border: 1px solid #cbd5e1;
-      font: inherit;
-      font-size: 0.95rem;
-    }
-    .form-row input:focus, .form-row textarea:focus {
-      outline: 2px solid var(--accent);
-      border-color: transparent;
-    }
-    .form-note { font-size: 0.82rem; color: var(--muted); margin-top: 10px; }
-    .form-success {
-      display: none;
-      margin-top: 14px;
-      padding: 12px 14px;
-      border-radius: 10px;
-      background: #ecfdf5;
-      color: #065f46;
-      border: 1px solid #a7f3d0;
-      font-size: 0.92rem;
-      font-weight: 600;
-    }
+.estimate{position:relative;z-index:2;width:100%;background:var(--white);border-radius:16px;padding:26px 26px 22px;box-shadow:0 24px 50px -20px rgba(0,0,0,.6)}
+.estimate::before{content:"";position:absolute;top:0;left:26px;right:26px;height:3px;background:linear-gradient(90deg,var(--brass-lo),var(--brass-hi),var(--brass-lo));border-radius:0 0 3px 3px}
+.estimate h2{font-size:24px;font-weight:700}
+.estimate .est-sub{font-size:14px;color:var(--ink-3);margin-top:6px}
+.est-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.est-fields .full{grid-column:1/-1}
+.field label{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:15.5px;color:var(--ink);background:#faf8f3;border:1.5px solid #ddd5c5;border-radius:10px;padding:12px 14px;transition:border-color .2s,box-shadow .2s,background .2s;appearance:none;-webkit-appearance:none}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238c6a2c' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:18px;padding-right:40px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brass);background:#fff;box-shadow:0 0 0 4px rgba(184,145,74,.18)}
+.estimate .btn{width:100%;margin-top:14px}
+.est-foot{display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;color:var(--ink-3);margin-top:12px}
+.est-foot a{font-weight:600;color:var(--ink);text-decoration:none}
+.est-foot svg{width:15px;height:15px;color:var(--brass)}
+.est-done{display:none;text-align:center;padding:16px 4px}
+.est-done svg{width:46px;height:46px;color:var(--brass);margin:0 auto 10px}
+.estimate.sent form{display:none}
+.estimate.sent .est-done{display:block}
 
-    /* Footer */
-    .site-footer {
-      background: var(--primary-dark);
-      color: rgba(255,255,255,0.75);
-      padding: 36px 0 88px;
-      font-size: 0.9rem;
-    }
-    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
+/* Trust rail */
+.rail{background:var(--steel-850);color:var(--paper);position:relative}
+.rail::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent,var(--brass),transparent)}
+.rail-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.rail-item{display:flex;align-items:center;gap:16px;padding:28px 24px;border-left:1px solid rgba(255,255,255,.08)}
+.rail-item:first-child{border-left:0;padding-left:0}
+.rail-item .ri{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(214,178,107,.12);box-shadow:inset 0 0 0 1px rgba(214,178,107,.3);color:var(--brass-hi);flex:none}
+.rail-item .ri svg{width:24px;height:24px}
+.rail-item strong{display:block;font-family:var(--display);font-size:17px;font-weight:600;line-height:1.25}
+.rail-item span{display:block;font-size:13.5px;color:var(--steel-200);margin-top:3px;line-height:1.4}
 
-    /* Sticky mobile CTA bar */
-    .mobile-bar {
-      display: none;
-      position: fixed;
-      left: 0; right: 0; bottom: 0;
-      z-index: 60;
-      background: #fff;
-      border-top: 1px solid var(--border);
-      padding: 10px 14px;
-      gap: 10px;
-      box-shadow: 0 -6px 20px rgba(0,0,0,0.08);
-    }
-    .mobile-bar a {
-      flex: 1;
-      text-align: center;
-      padding: 12px 10px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 0.95rem;
-    }
-    .mb-call { background: var(--accent); color: #fff; }
-    .mb-quote { background: var(--primary); color: #fff; }
+section{position:relative}
+.pad{padding:112px 0}
 
-    @media (max-width: 820px) {
-      .nav-links { display: none; }
-      .hero { padding: 48px 0 46px; }
-      .hero-grid, .contact-grid { grid-template-columns: 1fr; }
-      .mobile-bar { display: flex; }
-    }
-    @media (min-width: 821px) {
-      .site-footer { padding-bottom: 36px; }
-    }
-  </style>
+/* Specialties */
+.spec{background:var(--steel-900);color:var(--paper);overflow:hidden}
+.spec::after{content:"";position:absolute;right:-200px;top:-200px;width:700px;height:700px;background:radial-gradient(circle,rgba(214,178,107,.12),transparent 65%);pointer-events:none}
+.spec h2,.spec h3{color:var(--paper)}
+.spec .lede{color:var(--steel-200)}
+.spec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.cipp{display:grid;grid-template-columns:1.1fr .9fr;margin-top:56px;border-radius:22px;overflow:hidden;background:linear-gradient(160deg,var(--steel-800),var(--steel-850));box-shadow:inset 0 0 0 1px rgba(255,255,255,.07)}
+.cipp-art{background:linear-gradient(180deg,#1d3042,#15222f);padding:34px 34px 26px;position:relative;border-right:1px solid rgba(255,255,255,.07);display:flex;flex-direction:column;justify-content:center}
+.cipp-art svg{width:100%;height:auto;display:block}
+.cipp-art .legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-size:13px;color:var(--steel-200)}
+.cipp-art .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.cipp-copy{padding:46px 46px 44px}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:999px;background:rgba(214,178,107,.14);color:var(--brass-hi);box-shadow:inset 0 0 0 1px rgba(214,178,107,.35)}
+.cipp-copy h3{font-size:34px;font-weight:700;margin-top:18px}
+.cipp-copy p{color:var(--steel-200);margin-top:14px;font-size:16.5px}
+.checks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:var(--paper)}
+.checks svg{width:22px;height:22px;flex:none;color:var(--brass-hi);margin-top:1px}
+.cipp-copy .btn{margin-top:30px}
+
+.drain{display:grid;grid-template-columns:.9fr 1.1fr;margin-top:28px;border-radius:22px;overflow:hidden;background:var(--paper);color:var(--ink)}
+.drain h3{color:var(--ink)}
+.drain-copy{padding:46px}
+.drain-copy .pill{background:rgba(62,92,119,.1);color:var(--steel-700);box-shadow:inset 0 0 0 1px rgba(62,92,119,.3)}
+.drain-copy h3{font-size:34px;font-weight:700;margin-top:18px}
+.drain-copy p{color:var(--ink-2);margin-top:14px}
+.drain-copy .checks li{color:var(--ink)}
+.drain-copy .checks svg{color:var(--brass)}
+.drain-copy .btn{margin-top:30px}
+.drain-art{background:linear-gradient(180deg,#e9e3d6,#ddd4c2);padding:30px;display:flex;align-items:center;border-left:1px solid var(--line)}
+.drain-art svg{width:100%;height:auto}
+
+/* Services */
+.services{background:var(--paper)}
+.svc-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.svc{position:relative;background:var(--white);border-radius:18px;padding:32px 30px 30px;box-shadow:0 0 0 1px var(--line);transition:transform .3s ease,box-shadow .3s ease;overflow:hidden}
+.svc::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--brass-hi),var(--brass-lo));transform:scaleY(0);transform-origin:top;transition:transform .35s ease}
+.svc:hover{transform:translateY(-5px);box-shadow:0 0 0 1px rgba(184,145,74,.4),var(--shadow-md)}
+.svc:hover::after{transform:scaleY(1)}
+.svc .num{position:absolute;top:26px;right:28px;font-family:var(--display);font-weight:600;font-size:13px;color:var(--steel-400);letter-spacing:.1em}
+.svc-ico{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(160deg,var(--steel-800),var(--steel-950));color:var(--brass-hi);box-shadow:0 10px 20px -12px rgba(16,26,36,.8)}
+.svc-ico svg{width:34px;height:34px}
+.svc h3{font-size:22px;font-weight:600;margin-top:22px}
+.svc p{color:var(--ink-2);margin-top:10px;font-size:15.5px}
+.svc .more{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:600;font-size:14.5px;color:var(--steel-700);text-decoration:none}
+.svc .more svg{width:16px;height:16px;transition:transform .2s}
+.svc:hover .more svg{transform:translateX(4px)}
+.svc.feature{background:linear-gradient(165deg,var(--steel-850),var(--steel-950));box-shadow:0 0 0 1px rgba(214,178,107,.35),var(--shadow-md)}
+.svc.feature h3{color:var(--paper)}
+.svc.feature p{color:var(--steel-200)}
+.svc.feature .more{color:var(--brass-hi)}
+.svc.feature .svc-ico{background:linear-gradient(180deg,var(--brass-hi),var(--brass));color:var(--steel-950)}
+.svc.feature .num{color:var(--brass-hi)}
+
+/* Story */
+.story{background:linear-gradient(180deg,var(--paper-2),var(--paper));overflow:hidden}
+.story-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.story-card{position:relative;background:var(--white);border-radius:22px;padding:56px 48px 40px;box-shadow:var(--shadow-lg)}
+.story-card::before{content:"";position:absolute;inset:14px;border:1px solid rgba(184,145,74,.45);border-radius:14px;pointer-events:none}
+.story-card img{width:100%;max-width:420px;margin:0 auto}
+.story-card .cap{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:26px;font-family:var(--display);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3)}
+.story-card .cap::before,.story-card .cap::after{content:"";height:1px;width:40px;background:var(--brass)}
+.story-ribbon{position:absolute;top:-22px;right:30px;display:flex;align-items:center;gap:10px;background:var(--steel-850);color:var(--paper);padding:10px 16px 10px 10px;border-radius:12px;font-family:var(--display);font-weight:600;font-size:14px;box-shadow:var(--shadow-md)}
+.story-ribbon svg{width:30px;height:30px}
+.story-copy p{color:var(--ink-2);margin-top:18px;font-size:17.5px}
+.story-copy p.first{font-size:20px;color:var(--ink);font-weight:500;line-height:1.55}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.value{padding:20px;border-radius:14px;background:var(--white);box-shadow:0 0 0 1px var(--line)}
+.value svg{width:26px;height:26px;color:var(--brass)}
+.value strong{display:block;font-family:var(--display);font-size:17px;margin-top:10px}
+.value span{display:block;font-size:14px;color:var(--ink-3);margin-top:4px;line-height:1.45}
+
+/* Area */
+.area{background:var(--steel-850);color:var(--paper)}
+.area h2{color:var(--paper)}
+.area .lede{color:var(--steel-200)}
+.area-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.map-frame{margin:0;border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.1),0 30px 60px -24px rgba(0,0,0,.6);background:#fff}
+.map-frame img{width:100%;height:auto}
+.towns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:28px;list-style:none;padding:0}
+.towns li{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:10px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);font-weight:500;font-size:15px}
+.towns li svg{width:16px;height:16px;color:var(--brass-hi);flex:none}
+.towns li.core{background:rgba(214,178,107,.1);box-shadow:inset 0 0 0 1px rgba(214,178,107,.35)}
+.area-note{margin-top:22px;font-size:14.5px;color:var(--steel-200)}
+.area-note a{color:var(--brass-hi);font-weight:600;text-decoration:none}
+
+/* Hours */
+.hours{background:var(--paper)}
+.hours-card{display:grid;grid-template-columns:.85fr 1.15fr;border-radius:22px;overflow:hidden;background:var(--white);box-shadow:0 0 0 1px var(--line),var(--shadow-md)}
+.hours-left{padding:48px;background:linear-gradient(165deg,var(--paper-2),var(--paper-3))}
+.hours-left h2{font-size:clamp(30px,3vw,40px);font-weight:700;margin-top:14px}
+.hours-left p{color:var(--ink-2);margin-top:14px}
+.hours-left .btn{margin-top:26px}
+.hours-right{padding:44px 48px}
+.week{display:grid;gap:10px}
+.day{display:grid;grid-template-columns:62px 1fr 170px;align-items:center;gap:16px;font-size:15px}
+.day b{font-family:var(--display);font-weight:600}
+.bar{position:relative;height:12px;border-radius:99px;background:repeating-linear-gradient(90deg,#efe9dd 0 2px,#f6f2ea 2px 8.33%)}
+.bar span{position:absolute;top:0;bottom:0;border-radius:99px}
+.bar .std{left:33.33%;width:33.33%;background:linear-gradient(90deg,var(--steel-700),var(--steel-600))}
+.bar .appt{background:repeating-linear-gradient(-45deg,var(--brass) 0 5px,var(--brass-hi) 5px 10px);opacity:.85}
+.day em{font-style:normal;color:var(--ink-2);font-size:14px;text-align:right}
+.day em.ap{color:var(--brass-lo);font-weight:600}
+.scale{display:grid;grid-template-columns:62px 1fr 170px;gap:16px;font-size:11.5px;color:var(--ink-3);margin-top:6px}
+.scale div{display:flex;justify-content:space-between}
+.hours-legend{display:flex;gap:24px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+.hours-legend i{display:inline-block;width:22px;height:10px;border-radius:99px;margin-right:8px;vertical-align:0}
+
+/* FAQ */
+.faq{background:linear-gradient(180deg,var(--paper),var(--paper-2))}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
+.faq-side{position:sticky;top:120px}
+.faq-side .btn{margin-top:28px}
+.faq-list{display:grid;gap:14px}
+.qa{background:var(--white);border-radius:16px;box-shadow:0 0 0 1px var(--line);transition:box-shadow .25s}
+.qa[open]{box-shadow:0 0 0 1px rgba(184,145,74,.5),var(--shadow-md)}
+.qa summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 26px;font-family:var(--display);font-weight:600;font-size:19px;line-height:1.3;color:var(--ink)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary .pm{width:34px;height:34px;flex:none;border-radius:10px;display:grid;place-items:center;background:var(--paper-2);color:var(--brass-lo);transition:transform .3s,background .3s}
+.qa summary .pm svg{width:16px;height:16px}
+.qa[open] summary .pm{transform:rotate(45deg);background:var(--steel-850);color:var(--brass-hi)}
+.qa .ans{padding:0 26px 24px;color:var(--ink-2);font-size:16px}
+.qa .ans p+p{margin-top:10px}
+
+/* Contact */
+.contact{background:var(--steel-950);color:var(--paper);overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background:url("assets/photo-1-web.jpg") center/cover;opacity:.05;filter:grayscale(1)}
+.contact h2{color:var(--paper)}
+.contact-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.contact .lede{color:var(--steel-200)}
+.c-list{display:grid;gap:14px;margin-top:34px}
+.c-item{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:14px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);text-decoration:none;transition:background .2s}
+a.c-item:hover{background:rgba(255,255,255,.07)}
+.c-item .ci{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(214,178,107,.12);color:var(--brass-hi);flex:none}
+.c-item .ci svg{width:22px;height:22px}
+.c-item small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--steel-400)}
+.c-item strong{display:block;font-family:var(--display);font-size:19px;font-weight:600;margin-top:2px}
+.c-item strong.big{font-size:26px;color:var(--brass-hi)}
+.c-note{display:block;font-size:14px;color:var(--brass-hi);margin-top:2px}
+.contact .estimate h2{color:var(--ink)}
+.contact .estimate textarea{min-height:96px;resize:vertical}
+
+/* Footer */
+.footer{background:#0c141c;color:var(--steel-400);padding:56px 0 36px;font-size:14px}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:40px}
+.foot-grid img{height:84px;width:auto}
+.foot-grid h4{font-family:var(--display);color:var(--paper);font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:14px}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.foot-grid a{text-decoration:none;color:var(--steel-200)}
+.foot-grid a:hover{color:var(--brass-hi)}
+.foot-grid p{margin-top:16px;max-width:300px;line-height:1.6}
+.foot-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:13px}
+
+/* Mobile bar */
+.mbar{display:none}
+.m-only{display:none}
+@media (max-width:640px){.hide-sm{display:none}.m-only{display:inline}}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* Responsive */
+@media (max-width:1180px){
+  .nav-links{display:none}
+  .nav-call{margin-left:auto}
+  .hero-grid{grid-template-columns:1fr 1fr;gap:36px}
+}
+@media (max-width:980px){
+  .pad{padding:84px 0}
+  .hero-grid,.cipp,.drain,.story-grid,.area-grid,.hours-card,.faq-grid,.contact-grid,.svc-head{grid-template-columns:1fr}
+  .hero-visual{min-height:0;padding:22px;flex-direction:column;align-items:stretch}
+  .hero-visual .stamp{position:relative;top:auto;left:auto;right:auto;margin-bottom:120px}
+  .rail-grid{grid-template-columns:1fr 1fr}
+  .rail-item{border-left:0;padding-left:0}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .cipp-art{border-right:0;border-bottom:1px solid rgba(255,255,255,.07)}
+  .drain-art{order:-1;border-left:0;border-bottom:1px solid var(--line)}
+  .story-grid{gap:56px}
+  .faq-side{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px;padding-bottom:76px}
+  .wrap{padding:0 20px}
+  .concept{font-size:11.5px;padding:7px 12px}
+  .nav{height:68px;gap:12px}
+  .brand img{height:44px}
+  .brand-text{padding-left:10px}
+  .brand-text strong{font-size:15.5px}
+  .brand-text span{font-size:9.5px;letter-spacing:.12em}
+  .nav-call{padding:0;background:transparent}
+  .nav-call .ico{width:44px;height:44px;border-radius:11px}
+  .nav-call .ico svg{width:20px;height:20px}
+  .nav-call .txt{display:none}
+  .hero{padding:26px 0 40px}
+  .vet-badge{font-size:11.5px;padding:6px 12px 6px 6px;gap:8px;line-height:1.35}
+  .vet-badge .roundel{width:28px;height:28px}
+  .hero h1{font-size:35px;margin-top:18px}
+  .hero h1 .accent{white-space:normal}
+  .hero .sub{font-size:16.5px;margin-top:16px}
+  .hero-ctas{margin-top:22px;gap:10px}
+  .hero-ctas .btn{flex:1 1 100%;padding:16px 20px;font-size:17px}
+  .hero-proof{grid-template-columns:1fr 1fr;gap:10px 14px;margin-top:24px;padding-top:20px}
+  .hero-proof div{font-size:13.5px;align-items:flex-start}
+  .hero-visual{border-radius:18px;padding:16px}
+  .hero-visual .stamp{margin-bottom:90px}
+  .hero-visual .stamp .tag{font-size:11px;letter-spacing:.1em}
+  .estimate{padding:22px 18px 18px}
+  .est-fields{grid-template-columns:1fr}
+  .rail-grid{grid-template-columns:1fr}
+  .rail-item{padding:18px 0;border-top:1px solid rgba(255,255,255,.08)}
+  .rail-item:first-child{border-top:0}
+  .pad{padding:68px 0}
+  .section-title{font-size:30px}
+  .lede{font-size:16.5px}
+  .cipp,.drain{margin-top:36px;border-radius:18px}
+  .cipp-art,.drain-art{padding:20px}
+  .cipp-copy,.drain-copy{padding:30px 22px}
+  .cipp-copy h3,.drain-copy h3{font-size:27px}
+  .svc-grid{grid-template-columns:1fr;margin-top:36px;gap:14px}
+  .svc{padding:26px 22px}
+  .story-card{padding:46px 24px 28px}
+  .story-ribbon{right:16px;font-size:12.5px}
+  .values{grid-template-columns:1fr}
+  .towns li{font-size:14px;padding:10px 12px}
+  .hours-left,.hours-right{padding:30px 22px}
+  .day,.scale{grid-template-columns:34px 1fr 108px;gap:10px;font-size:13px}
+  .day em{font-size:11.5px;white-space:nowrap}
+  .hours-legend{flex-direction:column;gap:8px}
+  .qa summary{font-size:17px;padding:18px 18px}
+  .qa .ans{padding:0 18px 20px;font-size:15.5px}
+  .foot-grid{grid-template-columns:1fr}
+  .est-foot{flex-wrap:wrap;gap:6px}
+  .est-foot .opt{display:none}
+  .est-foot a{white-space:nowrap}
+  .cipp-art .callouts{display:none}
+  .cipp-art .legend{font-size:13.5px;gap:8px 16px}
+  .drain-art svg .callouts text{font-size:19px}
+  .pill{font-size:10.5px;letter-spacing:.1em;padding:6px 11px}
+  .story-card img{max-width:250px}
+  .story-card .cap{font-size:11.5px;letter-spacing:.14em;white-space:nowrap}
+  .story-card .cap::before,.story-card .cap::after{width:24px}
+  .value{display:grid;grid-template-columns:28px 1fr;column-gap:14px;align-items:start;padding:16px 18px}
+  .value svg{grid-row:span 2}
+  .value strong{margin-top:0}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(16,26,36,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 -10px 30px -10px rgba(0,0,0,.5)}
+  .mbar .btn{padding:14px 10px;font-size:16px;border-radius:10px}
+}
+</style>
 </head>
 <body>
-  <div class="preview-banner">
-    Free Website Modernization Concept for <strong>Kevin&#x27;s Plumbing &amp; Heating</strong> &middot; Prepared locally in Western NY by Nick Messer
+
+<div class="concept" role="note"><b>Concept preview</b> — <span class="hide-sm">a custom </span>redesign <span class="hide-sm">proposal </span>for Kevin's Plumbing &amp; Heating<span class="hide-sm">. Not the live website</span>.</div>
+
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Kevin's Plumbing &amp; Heating — home">
+      <img src="assets/logo-ink.png" alt="Kevin's Plumbing logo — Specializing in Trenchless Sewer Repairs and Drainage Services" width="720" height="484" />
+      <span class="brand-text"><strong>Kevin's Plumbing &amp; Heating</strong><span>Veteran-Owned · Amherst, NY</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#trenchless">Trenchless Sewer</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#area">Service Area</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="nav-call" href="tel:+17168689818" aria-label="Call Kevin's Plumbing at (716) 868-9818">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span>
+      <span class="txt"><small>Call for a free estimate</small><strong>(716) 868-9818</strong></span>
+    </a>
   </div>
+</header>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#" class="brand">
-        <span>Kevin&#x27;s Plumbing &amp; Heating</span>
-        <small>Amherst, NY &middot; Plumbing &amp; Heating</small>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#contact">Free Estimate</a>
-      </nav>
-      <a class="btn btn-accent" href="tel:7168689818">Call (716) 868-9818</a>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="location-pill">Serving Buffalo, Amherst, Cheektowaga, Tonawanda &amp; Western NY</div>
-          <h1>Veteran-Owned Plumbers Serving Amherst &amp; Buffalo</h1>
-          <p class="lead">Residential plumbing tailored to Western New York homes — from leaky faucets and clogged drains to sewer repair, trenchless lining, and water heaters, with free estimates.</p>
-          <div class="hero-actions">
-            <a class="btn btn-accent btn-lg" href="tel:7168689818">Call Now: (716) 868-9818</a>
-            <a class="btn btn-outline btn-lg" href="#contact">Request a Free Estimate</a>
-          </div>
-        </div>
-        <aside class="hero-card">
-          <h2>Why Local Homeowners Choose Kevin&#x27;s Plumbing &amp; Heating</h2>
-          <div class="trust-list">
-            <div class="trust-item"><span class="dot"></span><span>Veteran-owned, family-operated business</span></div>
-<div class="trust-item"><span class="dot"></span><span>Licensed &amp; insured — free estimates</span></div>
-<div class="trust-item"><span class="dot"></span><span>Serving Buffalo, Amherst, Cheektowaga &amp; Tonawanda</span></div>
-<div class="trust-item"><span class="dot"></span><span>Evenings/weekends available by appointment</span></div>
-          </div>
-        </aside>
+<main>
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="vet-badge">
+        <svg class="roundel" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#1b2a3a"/><circle cx="32" cy="32" r="27" fill="none" stroke="#d6b26b" stroke-width="1.5"/><rect x="4" y="27.5" width="56" height="9" fill="#d6b26b" opacity=".9"/><rect x="4" y="30.6" width="56" height="2.8" fill="#1b2a3a"/><circle cx="32" cy="32" r="15" fill="#1b2a3a" stroke="#d6b26b" stroke-width="1.5"/><path d="M32 19.5l3.3 7.6 8.2.7-6.2 5.4 1.9 8.1L32 37l-7.2 4.3 1.9-8.1-6.2-5.4 8.2-.7z" fill="#f6f3ec"/></svg>
+        <span>U.S. Air Force Veteran-Owned <span class="sep">·</span> Licensed &amp; Insured <span class="sep">·</span> Free Estimates</span>
       </div>
-    </section>
-
-    <section id="services" class="section">
-      <div class="container">
-        <span class="eyebrow">What We Do</span>
-        <h2>Our Plumbing &Amp; Heating Services</h2>
-        <p class="section-sub">Quality workmanship and clear communication for homes and businesses across Buffalo, Amherst, Cheektowaga, Tonawanda &amp; Western NY.</p>
-        <div class="cards-grid">
-          <article class="card">
-              <div class="card-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              </div>
-              <h3>Drain Cleaning &amp; Clog Removal</h3>
-              <p>Professional drain cleaning using advanced tools to clear grease, debris, and buildup.</p>
-            </article>
-<article class="card">
-              <div class="card-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              </div>
-              <h3>Sewer Repair &amp; Trenchless Lining</h3>
-              <p>Sewer line repair, replacement, and C.I.P.P. trenchless lining with minimal excavation.</p>
-            </article>
-<article class="card">
-              <div class="card-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              </div>
-              <h3>Water Heater Repair &amp; Installation</h3>
-              <p>Traditional tank and modern tankless systems matched to your home and budget.</p>
-            </article>
-<article class="card">
-              <div class="card-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              </div>
-              <h3>Water Line &amp; Curb Box Repair</h3>
-              <p>Underground water line repair and curb box service throughout WNY.</p>
-            </article>
-<article class="card">
-              <div class="card-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              </div>
-              <h3>Yard Drainage &amp; Sump Pumps</h3>
-              <p>Custom yard drainage and basement water prevention to protect your foundation.</p>
-            </article>
-<article class="card">
-              <div class="card-icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              </div>
-              <h3>Residential Plumbing</h3>
-              <p>Leaky faucets, repairs, and complete plumbing system service for local homeowners.</p>
-            </article>
-        </div>
+      <h1 id="hero-title">Veteran-Owned Plumbers &amp; <span class="accent">Trenchless Sewer</span> Specialists in Amherst,&nbsp;NY</h1>
+      <p class="sub">Residential plumbing built around Western New York homes — from clogged drains and water heaters to C.I.P.P. sewer lining that fixes the pipe without tearing up your yard.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-brass" href="tel:+17168689818"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call (716) 868-9818</a>
+        <a class="btn btn-ghost" href="#trenchless">How trenchless works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
-    </section>
-
-    
-
-    <section id="about" class="section">
-      <div class="container contact-grid" id="contact">
-        <div>
-          <span class="eyebrow">Local &amp; Reliable</span>
-          <h2>Get in Touch with Kevin&#x27;s Plumbing &amp; Heating</h2>
-          <p class="section-sub" style="margin-bottom: 16px;">Kevin&#x27;s Plumbing is a veteran-owned, family-operated business started by Kevin after his enlistment in the U.S. Air Force. Growing up in WNY, Kevin has assisted local homeowners with sewer maintenance, drainage services, and full residential plumbing across Buffalo and Western New York.</p>
-          <div class="contact-meta">
-            <div><strong>Phone:</strong> <a href="tel:7168689818">(716) 868-9818</a></div>
-<div><strong>Address:</strong> 140 Irwin Place, Amherst, NY 14228</div>
-<div><strong>Service Area:</strong> Buffalo, Amherst, Cheektowaga, Tonawanda &amp; Western NY</div>
-<div><strong>Hours:</strong> Mon-Fri 8:00 am – 4:00 pm; evenings/weekends by appointment</div>
-          </div>
-        </div>
-
-        <div class="form-card">
-          <h3 style="margin:0 0 6px; color:var(--primary); font-size:1.25rem;">Request a Fast Estimate</h3>
-          <p style="margin:0 0 18px; color:var(--muted); font-size:0.92rem;">Tell us what you need help with and we&rsquo;ll follow up promptly.</p>
-          <form id="quoteForm">
-            <div class="form-row">
-              <label for="qname">Your Name</label>
-              <input id="qname" name="name" type="text" required placeholder="Jane Smith" />
-            </div>
-            <div class="form-row">
-              <label for="qphone">Phone Number</label>
-              <input id="qphone" name="phone" type="tel" required placeholder="(716) 555-0199" />
-            </div>
-            <div class="form-row">
-              <label for="qdetails">How can we help?</label>
-              <textarea id="qdetails" name="details" rows="3" required placeholder="Briefly describe the job or issue..."></textarea>
-            </div>
-            <button type="submit" class="btn btn-accent" style="width:100%;">Send Estimate Request</button>
-            <p class="form-note">Concept preview: on launch, this form delivers leads directly to your email &amp; phone.</p>
-            <div id="formSuccess" class="form-success">Demo submitted! On your live site, this request goes straight to Kevin&#x27;s Plumbing &amp; Heating.</div>
-          </form>
-        </div>
+      <div class="hero-proof">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg>Family-operated, veteran-owned</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Licensed &amp; insured</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Evenings &amp; weekends by appt.</div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Buffalo, Amherst &amp; all of WNY</div>
       </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div><strong>Kevin&#x27;s Plumbing &amp; Heating</strong> &middot; Buffalo, Amherst, Cheektowaga, Tonawanda &amp; Western NY</div>
-      <div>Preview concept prepared by Nick Messer (WNY)</div>
-    </div>
-  </footer>
-
-  
-    <div class="mobile-bar">
-      <a class="mb-call" href="tel:7168689818">Call (716) 868-9818</a>
-      <a class="mb-quote" href="#contact">Free Estimate</a>
     </div>
 
-  <script>
-    document.getElementById('quoteForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      document.getElementById('formSuccess').style.display = 'block';
-      this.reset();
+    <div class="hero-visual">
+      <div class="bg" role="img" aria-label="Plumbing tools and brass fittings"></div>
+      <div class="stamp">
+        <div class="tag"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#d6b26b"/><rect x="2" y="28" width="60" height="8" fill="#1b2a3a"/><circle cx="32" cy="32" r="16" fill="#1b2a3a"/><path d="M32 19l3.4 7.8 8.4.8-6.4 5.6 1.9 8.3L32 37.1l-7.3 4.4 1.9-8.3-6.4-5.6 8.4-.8z" fill="#f6f3ec"/></svg><span><b>Trenchless</b> &amp; Drainage Pros</span></div>
+      </div>
+      <div class="estimate" id="estimate">
+        <h2>Get Your Free Estimate</h2>
+        <p class="est-sub">Three quick fields — we'll call you back to set a time.</p>
+        <form class="est-form" novalidate>
+          <div class="est-fields">
+            <div class="field"><label for="h-name">Name</label><input id="h-name" name="name" autocomplete="name" placeholder="Your name" required /></div>
+            <div class="field"><label for="h-phone">Phone</label><input id="h-phone" name="phone" type="tel" autocomplete="tel" placeholder="(716) 555-0123" required /></div>
+            <div class="field full"><label for="h-svc">What do you need?</label>
+              <select id="h-svc" name="service" required>
+                <option value="" selected disabled>Choose a service…</option>
+                <option>Sewer Repair / C.I.P.P. Trenchless Lining</option>
+                <option>Drain Cleaning &amp; Clog Removal</option>
+                <option>Water Heater Repair or Install</option>
+                <option>Water Line &amp; Curb Box Repair</option>
+                <option>Yard Drainage &amp; Sump Pumps</option>
+                <option>General Residential Plumbing</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn btn-steel" type="submit">Request Free Estimate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="est-foot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/></svg><span>No obligation<span class="opt"> · Prefer to talk?</span></span><a href="tel:+17168689818">(716) 868-9818</a></p>
+        </form>
+        <div class="est-done" role="status">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+          <h2>Request received</h2>
+          <p class="est-sub">This is a design preview, so nothing was sent. For service today, call <a href="tel:+17168689818"><b>(716) 868-9818</b></a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST RAIL -->
+<section class="rail" aria-label="Why homeowners choose Kevin's Plumbing">
+  <div class="wrap rail-grid">
+    <div class="rail-item"><span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l2.6 5.6 6.1.6-4.6 4.1 1.3 6L12 16l-5.4 3.1 1.3-6L3.3 9l6.1-.6z"/></svg></span><div><strong>U.S. Air Force Veteran</strong><span>Started by Kevin after his enlistment</span></div></div>
+    <div class="rail-item"><span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><div><strong>Family-Operated</strong><span>Grew up in WNY, working for WNY</span></div></div>
+    <div class="rail-item"><span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Licensed &amp; Insured</strong><span>Free estimates, no obligation</span></div></div>
+    <div class="rail-item"><span class="ri"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><strong>Evenings &amp; Weekends</strong><span>Available by appointment</span></div></div>
+  </div>
+</section>
+
+<!-- SPECIALTIES -->
+<section class="spec pad on-dark" id="trenchless" aria-labelledby="spec-title">
+  <div class="wrap">
+    <div class="spec-head rv">
+      <div>
+        <span class="eyebrow">Signature Specialties</span>
+        <h2 class="section-title" id="spec-title">Fix the pipe. Keep the driveway.</h2>
+        <p class="lede">Kevin's specializes in two jobs most WNY homeowners dread — a failing sewer line and a wet basement. Here's how we handle both.</p>
+      </div>
+      <a class="btn btn-ghost-light" href="tel:+17168689818">Talk it through: (716) 868-9818</a>
+    </div>
+
+    <article class="cipp rv">
+      <div class="cipp-art">
+        <svg viewBox="0 0 640 360" role="img" aria-labelledby="cipp-svg-t">
+          <title id="cipp-svg-t">Diagram: C.I.P.P. liner installed inside an existing sewer line under a lawn and driveway, with no trench</title>
+          <defs>
+            <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3b2c"/><stop offset="1" stop-color="#2b221a"/></linearGradient>
+            <linearGradient id="liner" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6c789"/><stop offset=".5" stop-color="#c9a35b"/><stop offset="1" stop-color="#97742f"/></linearGradient>
+            <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#5c4a37"/><circle cx="10" cy="10" r=".9" fill="#3a2e22"/></pattern>
+          </defs>
+          <g>
+            <path d="M28 118V62l52-38 52 38v56z" fill="#2d455c" stroke="#7f98ad" stroke-width="1.5"/>
+            <rect x="66" y="80" width="26" height="38" fill="#16232f" stroke="#7f98ad" stroke-width="1.2"/>
+            <rect x="40" y="72" width="18" height="16" fill="#d6b26b" opacity=".85"/>
+            <rect x="102" y="72" width="18" height="16" fill="#d6b26b" opacity=".85"/>
+          </g>
+          <rect x="132" y="112" width="200" height="10" rx="2" fill="#5f8a4e"/>
+          <g stroke="#7fae68" stroke-width="2" stroke-linecap="round">
+            <path d="M150 112v-7M160 112v-5M176 112v-8M196 112v-5M214 112v-7M232 112v-5M252 112v-8M270 112v-6M290 112v-7M310 112v-5"/>
+          </g>
+          <circle cx="212" cy="88" r="20" fill="#4f7a43"/><rect x="209" y="98" width="6" height="16" fill="#5a4330"/>
+          <rect x="332" y="112" width="150" height="10" fill="#8b949c"/>
+          <path d="M350 117h20M390 117h20M430 117h20" stroke="#c5d1db" stroke-width="1.5"/>
+          <rect x="482" y="112" width="40" height="10" fill="#b9b3a6"/>
+          <rect x="522" y="112" width="118" height="10" fill="#3a3f45"/>
+          <path d="M540 117h24M584 117h24" stroke="#d6b26b" stroke-width="2"/>
+          <rect x="0" y="122" width="640" height="238" fill="url(#soil)"/>
+          <rect x="0" y="122" width="640" height="238" fill="url(#dots)" opacity=".7"/>
+          <rect x="28" y="118" width="104" height="70" fill="#3e4954"/>
+          <rect x="142" y="106" width="14" height="128" fill="#8a96a1"/>
+          <rect x="138" y="102" width="22" height="8" rx="2" fill="#c5d1db"/>
+          <circle cx="588" cy="262" r="40" fill="#22303d" stroke="#7f98ad" stroke-width="3"/>
+          <circle cx="588" cy="262" r="30" fill="#121b24"/>
+          <path d="M120 228 L560 256" stroke="#6b7782" stroke-width="40" stroke-linecap="butt"/>
+          <g stroke="#2b221a" stroke-width="2.5" fill="none" stroke-linecap="round">
+            <path d="M232 214l6 10-5 8 7 10"/>
+            <path d="M380 222l-4 9 6 7-3 11"/>
+            <path d="M470 230l5 8-4 9"/>
+          </g>
+          <g stroke="#9c7a4a" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".9">
+            <path d="M380 196c4 8 0 14 4 22M388 198c-2 7 3 12 0 20M372 200c3 6-1 12 2 18"/>
+          </g>
+          <path d="M126 228.4 L556 255.6" stroke="url(#liner)" stroke-width="28" stroke-linecap="butt"/>
+          <path d="M126 222 L556 249.2" stroke="#f3e2bd" stroke-width="2" opacity=".7"/>
+          <g fill="#16232f" opacity=".75">
+            <path d="M210 230l14 3.4-14 5.4z"/>
+            <path d="M310 236.4l14 3.4-14 5.4z"/>
+            <path d="M410 242.8l14 3.4-14 5.4z"/>
+          </g>
+          <g class="callouts" font-family="Outfit, sans-serif" font-size="14" font-weight="600" fill="#f6f3ec">
+            <path d="M232 104V60" stroke="#d6b26b" stroke-width="1.5" stroke-dasharray="3 4"/>
+            <circle cx="232" cy="58" r="4" fill="#d6b26b"/>
+            <text x="244" y="46">Lawn &amp; landscaping stay put</text>
+            <path d="M408 104V82" stroke="#d6b26b" stroke-width="1.5" stroke-dasharray="3 4"/>
+            <circle cx="408" cy="80" r="4" fill="#d6b26b"/>
+            <text x="420" y="84">Driveway untouched</text>
+            <path d="M300 268v44" stroke="#d6b26b" stroke-width="1.5" stroke-dasharray="3 4"/>
+            <circle cx="300" cy="266" r="4" fill="#d6b26b"/>
+            <text x="312" y="322">New seamless pipe-within-a-pipe</text>
+            <text x="164" y="150" font-size="12" fill="#c5d1db" font-weight="500">Access point</text>
+            <text x="548" y="330" font-size="12" fill="#c5d1db" font-weight="500">Street main</text>
+          </g>
+        </svg>
+        <div class="legend"><span class="m-only"><i style="background:#5f8a4e"></i>Lawn &amp; driveway untouched</span><span><i style="background:#6b7782"></i>Existing damaged pipe</span><span><i style="background:#c9a35b"></i>Cured-in-place liner</span><span><i style="background:#9c7a4a"></i>Root intrusion &amp; cracks</span></div>
+      </div>
+      <div class="cipp-copy">
+        <span class="pill">Specialty · Trenchless Sewer Repair</span>
+        <h3>C.I.P.P. Trenchless Sewer Lining</h3>
+        <p>Cured-in-place pipe lining rebuilds a cracked or root-damaged sewer line from the inside. A resin-saturated liner goes into your existing pipe through an access point and cures into a new, seamless pipe — with minimal excavation.</p>
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>No trench across the lawn, driveway, or front walk</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>A jointless liner leaves no seams for roots to work into</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>Traditional sewer repair &amp; replacement when lining isn't the right fit</li>
+        </ul>
+        <a class="btn btn-brass" href="#contact">Get a free sewer estimate <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </article>
+
+    <article class="drain rv" id="drainage">
+      <div class="drain-copy">
+        <span class="pill">Specialty · Drainage Services</span>
+        <h3>Yard Drainage &amp; Basement Water Prevention</h3>
+        <p>When the snow lets go and the spring rain won't quit, water looks for the lowest point — usually your basement. Kevin builds custom yard drainage and sump pump solutions that move water away from the house to protect your foundation.</p>
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>Custom yard drainage for soggy, pooling lawns</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>Sump pump service for basement water prevention</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg>Built for Western New York thaws and downpours</li>
+        </ul>
+        <a class="btn btn-steel" href="#contact">Plan my drainage fix <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="drain-art">
+        <svg viewBox="0 0 640 380" role="img" aria-labelledby="drain-svg-t">
+          <title id="drain-svg-t">Diagram: yard drain and sump pump moving rain and snowmelt away from a home's foundation</title>
+          <defs>
+            <linearGradient id="ground2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7b6248"/><stop offset="1" stop-color="#4c3b2a"/></linearGradient>
+            <pattern id="gravel" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="2" fill="#9ea6ad"/><circle cx="9" cy="9" r="1.6" fill="#7f8a93"/></pattern>
+          </defs>
+          <g stroke="#3e5c77" stroke-width="2" stroke-linecap="round" opacity=".55">
+            <path d="M300 18l-6 16M340 30l-6 16M380 14l-6 16M420 34l-6 16M460 20l-6 16M500 38l-6 16M540 16l-6 16M580 32l-6 16M260 36l-6 16"/>
+          </g>
+          <path d="M0 150 L640 170 V380 H0z" fill="url(#ground2)"/>
+          <path d="M0 150 L640 170" stroke="#5f8a4e" stroke-width="8"/>
+          <path d="M20 150V78l90-56 90 56v72" fill="#213447" stroke="#16232f" stroke-width="2"/>
+          <rect x="44" y="96" width="34" height="28" fill="#d6b26b" opacity=".9"/>
+          <rect x="132" y="96" width="34" height="28" fill="#d6b26b" opacity=".9"/>
+          <rect x="196" y="78" width="9" height="80" fill="#7f98ad"/>
+          <rect x="20" y="150" width="190" height="130" fill="#e4dccb" stroke="#2d455c" stroke-width="6"/>
+          <rect x="20" y="276" width="190" height="10" fill="#2d455c"/>
+          <rect x="150" y="236" width="44" height="64" fill="#c5d1db" stroke="#2d455c" stroke-width="3"/>
+          <rect x="158" y="262" width="28" height="30" rx="4" fill="#b8914a"/>
+          <rect x="166" y="254" width="12" height="10" fill="#8c6a2c"/>
+          <path d="M150 284h44v14h-44z" fill="#6fa3c7" opacity=".6"/>
+          <path d="M172 254V178H250" fill="none" stroke="#2d455c" stroke-width="8" stroke-linejoin="round"/>
+          <path d="M236 196 L600 214" stroke="url(#gravel)" stroke-width="34"/>
+          <path d="M236 196 L600 214" stroke="#2d455c" stroke-width="12" stroke-dasharray="6 4"/>
+          <path d="M210 186 L250 186 L236 196" fill="none" stroke="#2d455c" stroke-width="6"/>
+          <g fill="#4d8bbf">
+            <path d="M330 194l16 4-16 5z"/>
+            <path d="M430 199l16 4-16 5z"/>
+            <path d="M530 204l16 4-16 5z"/>
+          </g>
+          <path d="M600 200v30" stroke="#2d455c" stroke-width="4"/>
+          <g fill="#4d8bbf" opacity=".8"><circle cx="612" cy="232" r="4"/><circle cx="622" cy="244" r="3"/><circle cx="608" cy="252" r="3.5"/></g>
+          <g class="callouts" font-family="Outfit, sans-serif" font-size="15" font-weight="600" fill="#f6f3ec">
+            <text x="272" y="262">Yard drain carries water</text>
+            <text x="272" y="282">away from the foundation</text>
+            <path d="M262 256v-40" stroke="#d6b26b" stroke-width="1.5" stroke-dasharray="3 4"/>
+            <circle cx="262" cy="214" r="4" fill="#d6b26b"/>
+            <text x="30" y="330">Sump pump keeps the basement dry</text>
+          </g>
+        </svg>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services pad" id="services" aria-labelledby="svc-title">
+  <div class="wrap">
+    <div class="svc-head rv">
+      <div>
+        <span class="eyebrow">Full-Service Residential Plumbing</span>
+        <h2 class="section-title" id="svc-title">Everything your home's plumbing needs, under one roof.</h2>
+      </div>
+      <p class="lede">From a dripping faucet to a full sewer line, every job gets the same disciplined, do-it-right approach — and a free estimate before any work begins.</p>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc rv">
+        <span class="num">01</span>
+        <div class="svc-ico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="14"/><circle cx="20" cy="20" r="3"/><path d="M20 6v8M20 26v8M6 20h8M26 20h8"/></svg></div>
+        <h3>Drain Cleaning &amp; Clog Removal</h3>
+        <p>Professional drain cleaning using advanced tools to clear grease, debris, and buildup — kitchens, baths, laundry, and main lines.</p>
+        <a class="more" href="#contact">Schedule drain service <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="svc feature rv">
+        <span class="num">02 · SPECIALTY</span>
+        <div class="svc-ico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h24a8 8 0 0 1 0 16H4"/><path d="M4 18h23a4 4 0 0 1 0 8H4"/><path d="M4 11v22"/><path d="M12 14l2-3M20 30l2 3" opacity=".8"/></svg></div>
+        <h3>Sewer Repair &amp; Trenchless Lining</h3>
+        <p>Sewer line repair, replacement, and C.I.P.P. trenchless lining with minimal excavation — so your lawn and driveway stay intact.</p>
+        <a class="more" href="#trenchless">See how lining works <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="svc rv">
+        <span class="num">03</span>
+        <div class="svc-ico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="5" width="20" height="30" rx="5"/><path d="M14 35v2M26 35v2"/><path d="M20 28c-2.6 0-4-1.7-4-3.8 0-2.6 2.6-3.6 2.6-6.2 1.6 1 3 2.4 3 3.8 1-.6 1.6-1.4 1.6-2.4 1.3 1.3 1.8 2.8 1.8 4.4 0 2.4-2 4.2-5 4.2z"/><path d="M15 10h10"/></svg></div>
+        <h3>Water Heater Repair &amp; Installation</h3>
+        <p>Traditional tank and modern tankless systems, matched to your home and your budget — repaired or installed right.</p>
+        <a class="more" href="#contact">Get hot water back <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="svc rv">
+        <span class="num">04</span>
+        <div class="svc-ico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15h34"/><path d="M3 15l3-3M9 15l3-3M15 15l3-3M27 15l3-3M33 15l3-3" opacity=".6"/><rect x="17" y="9" width="6" height="18" rx="1.5"/><path d="M15 9h10"/><path d="M4 31h12a4 4 0 0 0 4-4M36 31H24a4 4 0 0 1-4-4"/><circle cx="20" cy="31" r="3"/></svg></div>
+        <h3>Water Line &amp; Curb Box Repair</h3>
+        <p>Underground water line repair and curb box service throughout WNY — the buried line between the street shut-off and your home.</p>
+        <a class="more" href="#contact">Fix my water line <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="svc feature rv">
+        <span class="num">05 · SPECIALTY</span>
+        <div class="svc-ico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18L20 7l15 11"/><path d="M9 16v8h22v-8"/><path d="M5 29c3 0 3 2 6 2s3-2 6-2 3 2 6 2 3-2 6-2 3 2 6 2"/><path d="M5 35c3 0 3 2 6 2s3-2 6-2 3 2 6 2 3-2 6-2 3 2 6 2" opacity=".6"/></svg></div>
+        <h3>Yard Drainage &amp; Sump Pumps</h3>
+        <p>Custom yard drainage and basement water prevention to protect your foundation through WNY snowmelt and spring storms.</p>
+        <a class="more" href="#drainage">Stop the water <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="svc rv">
+        <span class="num">06</span>
+        <div class="svc-ico"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16h16a6 6 0 0 1 6 6v3"/><path d="M8 12v8"/><path d="M14 16v-5h-6M14 11h6"/><path d="M30 29c0 2-1.4 3.6-3 3.6S24 31 24 29c0-1.8 3-5.4 3-5.4s3 3.6 3 5.4z"/></svg></div>
+        <h3>Residential Plumbing</h3>
+        <p>Leaky faucets, repairs, and complete plumbing system service for local homeowners — the everyday work, done with care.</p>
+        <a class="more" href="#contact">Book a repair <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story pad" id="story" aria-labelledby="story-title">
+  <div class="wrap story-grid">
+    <div class="story-card rv">
+      <div class="story-ribbon">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#d6b26b"/><rect x="2" y="28" width="60" height="8" fill="#1b2a3a"/><circle cx="32" cy="32" r="16" fill="#1b2a3a"/><path d="M32 19l3.4 7.8 8.4.8-6.4 5.6 1.9 8.3L32 37.1l-7.3 4.4 1.9-8.3-6.4-5.6 8.4-.8z" fill="#f6f3ec"/></svg>
+        U.S. Air Force Veteran-Owned
+      </div>
+      <img src="assets/logo-ink.png" alt="Kevin's Plumbing — Commercial &amp; Residential — Specializing in Trenchless Sewer Repairs and Drainage Services — 716.868.9818" width="720" height="484" loading="lazy" />
+      <p class="cap">Family-Operated · WNY</p>
+    </div>
+    <div class="story-copy rv">
+      <span class="eyebrow">Our Story</span>
+      <h2 class="section-title" id="story-title">From serving his country to serving his hometown.</h2>
+      <p class="first">Kevin's Plumbing is a veteran-owned, family-operated business that Kevin started after his enlistment in the U.S. Air Force.</p>
+      <p>He grew up right here in Western New York, and he's helped local homeowners with sewer maintenance, drainage services, and full residential plumbing across Buffalo and the surrounding towns. Same neighborhoods, same winters, same lake-effect thaws.</p>
+      <div class="values">
+        <div class="value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l2.6 5.6 6.1.6-4.6 4.1 1.3 6L12 16l-5.4 3.1 1.3-6L3.3 9l6.1-.6z"/></svg><strong>Service</strong><span>A veteran's sense of duty, brought home.</span></div>
+        <div class="value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg><strong>Family-Run</strong><span>A family business, not a franchise.</span></div>
+        <div class="value"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><strong>WNY Roots</strong><span>Raised here. Working here.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREA -->
+<section class="area pad on-dark" id="area" aria-labelledby="area-title">
+  <div class="wrap area-grid">
+    <figure class="map-frame rv">
+      <img src="assets/photo-2-web.jpg" alt="Kevin's Plumbing service area map of Western New York: Buffalo, Tonawanda, Amherst, Williamsville, Cheektowaga, Depew, West Seneca, Orchard Park, Hamburg, Lackawanna, Clarence and Wheatfield" width="1600" height="1067" loading="lazy" />
+    </figure>
+    <div class="rv">
+      <span class="eyebrow">Service Area</span>
+      <h2 class="section-title" id="area-title">Proudly serving Buffalo, Amherst &amp; Western New York.</h2>
+      <p class="lede">Based on Irwin Place in Amherst, serving homeowners across Erie County and nearby Niagara County.</p>
+      <ul class="towns">
+        <li class="core"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Amherst</li>
+        <li class="core"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Buffalo</li>
+        <li class="core"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Cheektowaga</li>
+        <li class="core"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Tonawanda</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Williamsville</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Depew</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>West Seneca</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Orchard Park</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Hamburg</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Lackawanna</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Clarence</li>
+        <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7.3C5 14.6 12 22 12 22s7-7.4 7-12.7A7 7 0 0 0 12 2zm0 9.6a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Wheatfield</li>
+      </ul>
+      <p class="area-note">Not sure if you're in range? <a href="tel:+17168689818">Call (716) 868-9818</a> and ask.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS -->
+<section class="hours pad" id="hours" aria-labelledby="hours-title">
+  <div class="wrap">
+    <div class="hours-card rv">
+      <div class="hours-left">
+        <span class="eyebrow">Availability</span>
+        <h2 id="hours-title">Work all day? We can come after hours.</h2>
+        <p>Regular hours are Monday–Friday, 8:00 am to 4:00 pm. Need someone after work or on the weekend? Evening and weekend appointments are available — just ask when you call.</p>
+        <a class="btn btn-steel" href="tel:+17168689818"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Book an appointment</a>
+      </div>
+      <div class="hours-right">
+        <div class="week" aria-label="Weekly schedule">
+          <div class="day"><b>Mon</b><div class="bar"><span class="std"></span><span class="appt" style="left:66.67%;width:16.67%"></span></div><em>8:00 am – 4:00 pm</em></div>
+          <div class="day"><b>Tue</b><div class="bar"><span class="std"></span><span class="appt" style="left:66.67%;width:16.67%"></span></div><em>8:00 am – 4:00 pm</em></div>
+          <div class="day"><b>Wed</b><div class="bar"><span class="std"></span><span class="appt" style="left:66.67%;width:16.67%"></span></div><em>8:00 am – 4:00 pm</em></div>
+          <div class="day"><b>Thu</b><div class="bar"><span class="std"></span><span class="appt" style="left:66.67%;width:16.67%"></span></div><em>8:00 am – 4:00 pm</em></div>
+          <div class="day"><b>Fri</b><div class="bar"><span class="std"></span><span class="appt" style="left:66.67%;width:16.67%"></span></div><em>8:00 am – 4:00 pm</em></div>
+          <div class="day"><b>Sat</b><div class="bar"><span class="appt" style="left:33.3%;width:50%"></span></div><em class="ap">By appointment</em></div>
+          <div class="day"><b>Sun</b><div class="bar"><span class="appt" style="left:33.3%;width:50%"></span></div><em class="ap">By appointment</em></div>
+        </div>
+        <div class="scale" aria-hidden="true"><span></span><div><span>12a</span><span>6a</span><span>12p</span><span>6p</span><span>12a</span></div><span></span></div>
+        <div class="hours-legend"><span><i style="background:linear-gradient(90deg,#2d455c,#3e5c77)"></i>Regular hours</span><span><i style="background:repeating-linear-gradient(-45deg,#b8914a 0 5px,#d6b26b 5px 10px)"></i>Evenings &amp; weekends — by appointment</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq pad" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="faq-side rv">
+      <span class="eyebrow">Amherst &amp; WNY Plumbing FAQ</span>
+      <h2 class="section-title" id="faq-title">Straight answers before you call.</h2>
+      <p class="lede">The questions Western New York homeowners ask most — answered plainly.</p>
+      <a class="btn btn-brass" href="tel:+17168689818"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Ask Kevin: (716) 868-9818</a>
+    </div>
+    <div class="faq-list">
+      <details class="qa rv" open>
+        <summary>What is C.I.P.P. trenchless sewer lining, and why do Amherst homeowners choose it?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="ans"><p>C.I.P.P. (cured-in-place pipe) lining repairs a damaged sewer line from the inside. A resin-saturated liner is placed inside the existing pipe and cured in place, forming a new seamless pipe within the old one.</p><p>Because it needs minimal excavation, Amherst and Buffalo-area homeowners choose it to avoid tearing up driveways, lawns, landscaping and walkways. Kevin's Plumbing specializes in trenchless sewer repairs — call (716) 868-9818 for a free estimate.</p></div>
+      </details>
+      <details class="qa rv">
+        <summary>Do you repair curb boxes and underground water lines in WNY?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="ans"><p>Yes. Kevin's Plumbing provides underground water line repair and curb box service throughout Western New York, including Amherst, Buffalo, Cheektowaga and Tonawanda. The curb box is the access point for the shut-off valve on your water service line, usually near the street.</p></div>
+      </details>
+      <details class="qa rv">
+        <summary>Can you help with yard drainage and sump pumps during WNY thaws and heavy rain?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="ans"><p>Yes. Kevin's Plumbing designs custom yard drainage and provides sump pump service for basement water prevention, helping protect your foundation when Western New York snowmelt and heavy spring rain saturate the ground.</p></div>
+      </details>
+      <details class="qa rv">
+        <summary>Are estimates free, and do you offer evening or weekend appointments?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="ans"><p>Yes. Estimates are free. Regular hours are Monday through Friday, 8:00 am to 4:00 pm, and evening and weekend appointments are available by appointment. Call (716) 868-9818 to schedule.</p></div>
+      </details>
+      <details class="qa rv">
+        <summary>Which Western New York towns does Kevin's Plumbing serve?<span class="pm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <div class="ans"><p>Kevin's Plumbing is based at 140 Irwin Place in Amherst, NY and serves Buffalo, Amherst, Cheektowaga, Tonawanda and surrounding Western New York communities, including Williamsville, Depew, West Seneca, Orchard Park, Hamburg, Lackawanna, Clarence and Wheatfield.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact pad on-dark" id="contact" aria-labelledby="contact-title">
+  <div class="wrap contact-grid">
+    <div class="rv">
+      <span class="eyebrow">Contact · Amherst, NY</span>
+      <h2 class="section-title" id="contact-title">Let's get your plumbing squared away.</h2>
+      <p class="lede">Call for a free estimate, or send a quick request and we'll call you back to set a time — evenings and weekends available by appointment.</p>
+      <div class="c-list">
+        <a class="c-item" href="tel:+17168689818"><span class="ci"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><div><small>Call for a free estimate</small><strong class="big">(716) 868-9818</strong></div></a>
+        <a class="c-item" href="https://www.google.com/maps/search/?api=1&amp;query=140+Irwin+Place+Amherst+NY+14228" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><small>Address</small><strong>140 Irwin Place, Amherst, NY 14228</strong></div></a>
+        <div class="c-item"><span class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>Hours</small><strong>Mon–Fri 8:00 am – 4:00 pm</strong><span class="c-note">Evenings &amp; weekends by appointment</span></div></div>
+      </div>
+    </div>
+    <div class="estimate rv" id="estimate-2">
+      <h2>Request a Free Estimate</h2>
+      <p class="est-sub">Licensed &amp; insured · Veteran-owned · No obligation</p>
+      <form class="est-form" novalidate>
+        <div class="est-fields">
+          <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" placeholder="Your name" required /></div>
+          <div class="field"><label for="c-phone">Phone</label><input id="c-phone" name="phone" type="tel" autocomplete="tel" placeholder="(716) 555-0123" required /></div>
+          <div class="field full"><label for="c-svc">Service</label>
+            <select id="c-svc" name="service" required>
+              <option value="" selected disabled>Choose a service…</option>
+              <option>Sewer Repair / C.I.P.P. Trenchless Lining</option>
+              <option>Drain Cleaning &amp; Clog Removal</option>
+              <option>Water Heater Repair or Install</option>
+              <option>Water Line &amp; Curb Box Repair</option>
+              <option>Yard Drainage &amp; Sump Pumps</option>
+              <option>General Residential Plumbing</option>
+            </select>
+          </div>
+          <div class="field full"><label for="c-msg">Details <span style="text-transform:none;letter-spacing:0;font-weight:500;color:var(--ink-3)">(optional)</span></label><textarea id="c-msg" name="message" placeholder="Town, what's happening, best time to reach you…"></textarea></div>
+        </div>
+        <button class="btn btn-brass" type="submit">Send My Request <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
+      <div class="est-done" role="status">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+        <h2>Request received</h2>
+        <p class="est-sub">This is a design preview, so nothing was sent. For service today, call <a href="tel:+17168689818"><b>(716) 868-9818</b></a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <img src="assets/logo-light.png" alt="Kevin's Plumbing" width="720" height="484" loading="lazy" />
+        <p>U.S. Air Force veteran-owned, family-operated plumbing serving Buffalo, Amherst, Cheektowaga, Tonawanda &amp; Western New York.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#trenchless">C.I.P.P. Trenchless Lining</a></li>
+          <li><a href="#services">Sewer Repair</a></li>
+          <li><a href="#services">Drain Cleaning</a></li>
+          <li><a href="#services">Water Heaters</a></li>
+          <li><a href="#services">Water Line &amp; Curb Box</a></li>
+          <li><a href="#drainage">Yard Drainage &amp; Sump Pumps</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service Area</h4>
+        <ul>
+          <li>Amherst &amp; Williamsville</li>
+          <li>Buffalo</li>
+          <li>Cheektowaga &amp; Depew</li>
+          <li>Tonawanda &amp; Wheatfield</li>
+          <li>Southtowns &amp; Clarence</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+17168689818">(716) 868-9818</a></li>
+          <li>140 Irwin Place<br />Amherst, NY 14228</li>
+          <li>Mon–Fri 8 am – 4 pm<br />Evenings/weekends by appt.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Kevin's Plumbing &amp; Heating · Amherst, NY · Licensed &amp; Insured</span>
+      <span>Concept redesign preview</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick contact">
+  <a class="btn btn-brass" href="tel:+17168689818"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.2 15.2 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call Now</a>
+  <a class="btn btn-ghost-light" href="#estimate">Free Estimate</a>
+</nav>
+
+<script>
+(function(){
+  var header=document.querySelector('.site-header');
+  var onScroll=function(){header.classList.toggle('scrolled',window.scrollY>8)};
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+    },{rootMargin:'0px 0px -4% 0px',threshold:0});
+    els.forEach(function(el){
+      if(el.getBoundingClientRect().top<window.innerHeight){el.classList.add('in')}else{io.observe(el)}
     });
-  </script>
+  }else{els.forEach(function(el){el.classList.add('in')})}
+
+  [].forEach.call(document.querySelectorAll('.est-form'),function(f){
+    f.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      var ok=true;
+      [].forEach.call(f.querySelectorAll('[required]'),function(i){
+        var bad=!i.value.trim();
+        i.style.borderColor=bad?'#b4532a':'';
+        if(bad&&ok){i.focus();ok=false}
+      });
+      if(ok){f.closest('.estimate').classList.add('sent')}
+    });
+  });
+
+  var qas=document.querySelectorAll('.qa');
+  [].forEach.call(qas,function(d){d.addEventListener('toggle',function(){if(d.open){[].forEach.call(qas,function(o){if(o!==d)o.open=false})}})});
+})();
+</script>
 </body>
 </html>

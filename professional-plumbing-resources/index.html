@@ -182,10 +182,15 @@ p{margin:0;text-wrap:pretty}
 .hero-actions small{display:block;font:400 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;opacity:.7;margin-bottom:5px}
 .hero-actions .btn{flex-direction:row;text-align:left}
 .hero-actions .btn span{display:flex;flex-direction:column}
-.proof{list-style:none;padding:0;margin:clamp(26px,3vw,36px) 0 0;display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--rule);max-width:760px}
+.hero-rating{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:20px;text-decoration:none;color:var(--ink-2);font-size:14.5px}
+.hero-rating .stars{color:var(--brass-ink);font-size:15px;letter-spacing:2px;line-height:1}
+.hero-rating b{font:400 21px/1 var(--serif);color:var(--ink);letter-spacing:-.01em;margin-right:3px}
+.hero-rating .t{text-decoration:underline;text-decoration-color:var(--rule-2);text-decoration-thickness:1px;text-underline-offset:5px}
+.hero-rating:hover .t{text-decoration-color:var(--brass-ink)}
+.hero-rating svg{width:13px;height:13px;align-self:center;color:var(--brass-ink)}
+.proof{list-style:none;padding:0;margin:clamp(18px,2vw,24px) 0 0;display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--rule);max-width:760px}
 .proof li{padding:14px 22px 0 0;margin-right:22px;border-right:1px solid var(--rule);font-size:14.5px;color:var(--ink-2)}
 .proof li:last-child{border-right:0}
-.proof .stars{color:var(--brass-ink);letter-spacing:2px}
 .plate{margin:0;justify-self:end;width:100%;max-width:440px}
 .plate img{width:100%;height:auto;box-shadow:0 1px 0 var(--rule),0 30px 60px -40px rgba(18,17,16,.45)}
 .plate figcaption{margin-top:12px;color:var(--muted);font-size:11px}
@@ -286,6 +291,62 @@ p{margin:0;text-wrap:pretty}
 .panel-body{transition:opacity .2s}
 .panel-body.fade{opacity:0}
 
+/* ===== reviews ===== */
+.rev{border-bottom:1px solid var(--rule)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
+.rq{margin:0;background:var(--card);border:1px solid var(--rule-2);padding:clamp(22px,2.2vw,30px);display:flex;flex-direction:column;min-width:0}
+.rq-top{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--rule);margin-bottom:22px}
+.rq-top>*{line-height:20px}
+.rq-top .mono{font-size:11px;color:var(--brass-ink);text-align:right}
+.rq .stars,.rev-score .stars{color:var(--brass-ink);font-size:15px;letter-spacing:3px;white-space:nowrap}
+.rq blockquote{margin:0 0 28px}
+.rq blockquote p{font:400 19px/1.45 var(--serif);letter-spacing:-.006em;color:var(--ink)}
+.rq blockquote p:first-child{text-indent:-.42em}
+.rq blockquote p:first-child::before{content:"\201C";color:var(--brass-ink)}
+.rq blockquote p:last-child::after{content:"\201D";color:var(--brass-ink)}
+.rq figcaption{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 14px;padding-top:16px;border-top:1px solid var(--rule)}
+.rq figcaption b{font:italic 400 21px/1.2 var(--serif);letter-spacing:-.01em}
+.rq figcaption .mono{font-size:11px;color:var(--muted)}
+/* lead quote: a drawing plate, corner ticks like Fig. I */
+.rq-lead{grid-column:span 2;padding:clamp(26px,3.4vw,52px);--o:14px;--l:18px;--t:var(--ink);
+  background:
+    linear-gradient(var(--t),var(--t)) left var(--o) top var(--o)/var(--l) 1px,
+    linear-gradient(var(--t),var(--t)) left var(--o) top var(--o)/1px var(--l),
+    linear-gradient(var(--t),var(--t)) right var(--o) top var(--o)/var(--l) 1px,
+    linear-gradient(var(--t),var(--t)) right var(--o) top var(--o)/1px var(--l),
+    linear-gradient(var(--t),var(--t)) left var(--o) bottom var(--o)/var(--l) 1px,
+    linear-gradient(var(--t),var(--t)) left var(--o) bottom var(--o)/1px var(--l),
+    linear-gradient(var(--t),var(--t)) right var(--o) bottom var(--o)/var(--l) 1px,
+    linear-gradient(var(--t),var(--t)) right var(--o) bottom var(--o)/1px var(--l),
+    var(--card);
+  background-repeat:no-repeat}
+.rq-lead blockquote p:first-child{font:300 clamp(25px,2.4vw,35px)/1.2 var(--serif);letter-spacing:-.02em;font-variation-settings:"opsz" 72;max-width:30ch}
+.rq-lead blockquote p:first-child::before{color:var(--brass)}
+.rq-lead blockquote p+p{margin-top:22px;font:400 16.5px/1.6 var(--sans);letter-spacing:0;color:var(--ink-2);max-width:62ch}
+.rq-lead figcaption b{font-size:24px}
+.rev-score{background:var(--black);color:var(--paper);padding:clamp(24px,2.6vw,36px);display:flex;flex-direction:column;min-width:0}
+.rs-top{display:flex;justify-content:space-between;gap:12px;color:var(--brass-hi);font-size:11px;padding-bottom:16px;border-bottom:1px solid var(--rule-d)}
+.rs-top span+span{color:rgba(243,238,228,.5)}
+.rs-score{display:flex;align-items:flex-end;gap:20px;margin:clamp(26px,3vw,40px) 0 clamp(26px,3vw,36px)}
+.rs-num{font:300 clamp(84px,8.2vw,124px)/.78 var(--serif);letter-spacing:-.045em;font-variation-settings:"opsz" 144}
+.rs-num span{color:var(--brass)}
+.rev-score .stars{color:var(--brass-hi);font-size:17px;letter-spacing:4px;display:block}
+.rs-count{margin-top:12px;color:rgba(243,238,228,.7);font-size:11px}
+.rs-q{margin:0 0 30px}
+.rs-q p{font:italic 300 20px/1.4 var(--serif);color:rgba(243,238,228,.92);text-indent:-.4em}
+.rs-q p::before{content:"\201C";color:var(--brass-hi)}
+.rs-q p::after{content:"\201D";color:var(--brass-hi)}
+.rs-q figcaption{margin-top:12px;font-size:11px;color:rgba(243,238,228,.55)}
+.rs-q figcaption b{display:block;margin-bottom:5px;font-weight:400;color:var(--brass-hi)}
+.rs-act{margin-top:auto}
+.rs-fb{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;min-height:58px;padding:10px 0;border-block:1px solid var(--rule-d);text-decoration:none;color:rgba(243,238,228,.88);font-size:15px;margin-bottom:22px}
+.rs-fb .mono{color:var(--brass-hi);font-size:11px}
+.rs-fb svg{width:13px;height:13px;margin-left:auto;color:var(--brass-hi);flex:none}
+.rs-fb:hover{color:var(--paper)}
+.rs-fb:hover span:not(.mono){text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--brass-hi)}
+.rev-score .btn{width:100%;white-space:normal;text-align:center}
+.rev-note{margin-top:18px;color:var(--muted);font-size:11px;line-height:1.6}
+
 /* ===== FAQ ===== */
 .faq-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr);gap:clamp(32px,6vw,110px);align-items:start}
 .faq-side{position:sticky;top:100px}
@@ -328,6 +389,15 @@ p{margin:0;text-wrap:pretty}
 .mbar{display:none}
 
 /* ===== responsive ===== */
+@media (min-width:1181px) and (max-width:1380px){
+  /* five nav links: tighten the masthead so the name keeps to two lines */
+  .mast-in{gap:2vw}
+  .mast-name{padding-left:2vw}
+  .mast-right{gap:20px}
+  .mast-nav{gap:16px}
+  .mast-nav a{letter-spacing:.1em}
+  .mast-cta .btn{padding:0 16px}
+}
 @media (max-width:1180px){
   .mast-nav{display:none}
 }
@@ -344,6 +414,15 @@ p{margin:0;text-wrap:pretty}
   .faq-grid{grid-template-columns:1fr}
   .faq-side{position:static}
   .contact-grid{grid-template-columns:1fr}
+  .rev-grid{grid-template-columns:1fr}
+  .rq-lead{grid-column:auto}
+  .rev-score{order:-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(24px,4vw,48px);align-items:center}
+  .rs-top{grid-column:1/-1}
+  .rs-score{grid-column:1;grid-row:2}
+  .rs-q{grid-column:2;grid-row:2;margin:0}
+  .rs-act{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;margin-top:4px}
+  .rs-fb{margin:0}
+  .rev-score .btn{width:auto;padding-inline:28px}
 }
 @media (max-width:760px){
   body{font-size:16.5px;padding-bottom:76px}
@@ -373,6 +452,20 @@ p{margin:0;text-wrap:pretty}
   .faq summary{grid-template-columns:30px 1fr 44px}
   .faq .a{padding:0 0 26px 40px}
   .clist div{grid-template-columns:1fr;gap:4px}
+  .hero-rating{margin-top:16px}
+  .rev-score{display:flex;align-items:stretch}
+  .rs-score{margin:24px 0 26px}
+  .rs-q{margin:0 0 26px}
+  .rs-q p{font-size:18.5px}
+  .rs-act{display:block;margin-top:0}
+  .rs-fb{margin-bottom:20px;row-gap:2px}
+  .rs-fb .mono{flex-basis:100%}
+  .rev-score .btn{width:100%}
+  .rq-lead{--o:10px;--l:14px;padding:32px 24px}
+  .rq blockquote p{font-size:18px}
+  .rq-lead blockquote p:first-child{font-size:24px}
+  .rq-lead blockquote p+p{font-size:15.5px}
+  .rq figcaption b{font-size:20px}
   .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--black);padding:10px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #2a2622}
   .mbar .btn{min-height:52px;font-size:16px}
 }
@@ -391,7 +484,7 @@ p{margin:0;text-wrap:pretty}
     </a>
     <div class="mast-right">
       <nav class="mast-nav mono" aria-label="Primary">
-        <a href="#services">Services</a><a href="#diagnose">Diagnose</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+        <a href="#services">Services</a><a href="#diagnose">Diagnose</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
       </nav>
       <div class="mast-cta">
         <a class="btn btn-line-d" href="sms:+17169978524">Text us</a>
@@ -428,11 +521,11 @@ p{margin:0;text-wrap:pretty}
         <a class="btn btn-line btn-lg" href="sms:+17169978524?&amp;body=Hi%20PPR%20%E2%80%94%20I%27d%20like%20an%20estimate%20for%3A%20"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span><small>Text a photo</small>(716) 997-8524</span></a>
         <a class="btn btn-line btn-lg" href="#callback"><span><small>Or</small>Request a callback</span></a>
       </div>
+      <a class="hero-rating" href="https://www.google.com/maps/search/Professional+Plumbing+Resources+Cheektowaga+NY?hl=en" target="_blank" rel="noopener"><span class="stars" role="img" aria-label="Rated 5.0 out of 5"><span aria-hidden="true">★★★★★</span></span><span><b>5.0</b> <span class="t">on Google · 174 reviews</span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <ul class="proof">
         <li>Free estimates</li>
         <li>Up-front pricing</li>
         <li>Licensed &amp; insured Master Plumber</li>
-        <li><span class="stars" aria-hidden="true">★★★★★</span> 5.0 on Google · 10 reviews</li>
       </ul>
     </div>
     <figure class="plate">
@@ -722,11 +815,84 @@ p{margin:0;text-wrap:pretty}
   </div>
 </section>
 
+<!-- ===== Reviews (quoted verbatim from the Google listing; cuts marked with …) ===== -->
+<section class="sec rev" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="sec-label mono">§ 03 — Reviews</span>
+        <h2 id="rev-h">Five stars, <em>in their own words.</em></h2>
+      </div>
+      <p class="sec-lede">Excerpts from PPR's Google reviews, quoted word for word: a second opinion, water in the basement, a tankless install, and the cleanup afterward.</p>
+    </div>
+
+    <div class="rev-grid">
+      <figure class="rq rq-lead">
+        <div class="rq-top">
+          <span class="stars" role="img" aria-label="Rated 5 out of 5"><span aria-hidden="true">★★★★★</span></span>
+          <span class="mono">Second opinion</span>
+        </div>
+        <blockquote>
+          <p>Just an awesome company. Had a second opinion for a backup in the basement&nbsp;… Professional plumbers came in and didn’t see any problem and would have charged half of the other company if I did have to fix it.</p>
+          <p>… They were accommodating to my work schedule, very personable, listened to my concerns and addressed every issue and cleaned up after. Can’t beat their prices for a great job done. They’re definitely my guys for plumbing projects. Highly recommend!!!</p>
+        </blockquote>
+        <figcaption><b>Sue W.</b><span class="mono">Google review · Dec 2026</span></figcaption>
+      </figure>
+
+      <aside class="rev-score" aria-labelledby="rs-h">
+        <div class="rs-top mono"><span id="rs-h">Google rating</span><span>PPR Buffalo</span></div>
+        <div class="rs-score">
+          <p class="rs-num">5<span>.</span>0</p>
+          <div>
+            <span class="stars" role="img" aria-label="Rated 5.0 out of 5"><span aria-hidden="true">★★★★★</span></span>
+            <p class="rs-count mono">174 Google reviews</p>
+          </div>
+        </div>
+        <figure class="rs-q">
+          <blockquote style="margin:0"><p>Adam and Jarrett are true professionals. Their work is exceptional! We’d highly recommend them!</p></blockquote>
+          <figcaption class="mono"><b>Troy G.</b>Google review · Dec 2026</figcaption>
+        </figure>
+        <div class="rs-act">
+          <a class="rs-fb" href="https://www.facebook.com/Professionalplumbingresources/" target="_blank" rel="noopener"><span class="mono">Facebook</span><span>100% recommend · 10 reviews</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-brass" href="https://www.google.com/maps/search/Professional+Plumbing+Resources+Cheektowaga+NY?hl=en" target="_blank" rel="noopener">Read all 174 reviews <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </aside>
+
+      <figure class="rq">
+        <div class="rq-top">
+          <span class="stars" role="img" aria-label="Rated 5 out of 5"><span aria-hidden="true">★★★★★</span></span>
+          <span class="mono">Drain tile</span>
+        </div>
+        <blockquote><p>… When EVERY company I called said I needed drain tile to eliminate the water in my basement- PPR was the only company to say that I likely had drain tile, but it just needed to be cleaned out.&nbsp;…</p></blockquote>
+        <figcaption><b>Sarah J.</b><span class="mono">Google review · Sep 2026</span></figcaption>
+      </figure>
+
+      <figure class="rq">
+        <div class="rq-top">
+          <span class="stars" role="img" aria-label="Rated 5 out of 5"><span aria-hidden="true">★★★★★</span></span>
+          <span class="mono">Tankless system</span>
+        </div>
+        <blockquote><p>No need to look any further. These are your guys. Adam and Jarrett are the total package. Beyond knowledgeable, meticulous work, and extremely fair pricing. They just installed this beautiful tankless system for us last week, and we are so impressed!!&nbsp;…</p></blockquote>
+        <figcaption><b>Sarah R.</b><span class="mono">Google review · 2025</span></figcaption>
+      </figure>
+
+      <figure class="rq">
+        <div class="rq-top">
+          <span class="stars" role="img" aria-label="Rated 5 out of 5"><span aria-hidden="true">★★★★★</span></span>
+        </div>
+        <blockquote><p>PPR is beyond amazing!!! If I could give them 10 stars I would. These guys are honest, professional, outgoing and CARING guys. They go by their word and that means a lot. They work hard the whole time and cleanup is awesome.&nbsp;…</p></blockquote>
+        <figcaption><b>Janet C.</b><span class="mono">Google review · Oct 2026</span></figcaption>
+      </figure>
+    </div>
+    <p class="rev-note mono">Quoted as written; cuts marked “…”. Rating and review count as listed on Google, Dec 2026.</p>
+  </div>
+</section>
+
 <!-- ===== FAQ ===== -->
 <section class="sec faq" id="faq" aria-labelledby="faq-h">
   <div class="wrap faq-grid">
     <div class="faq-side">
-      <span class="sec-label mono">§ 03 — Questions</span>
+      <span class="sec-label mono">§ 04 — Questions</span>
       <h2 id="faq-h">Straight answers, <em>before you call.</em></h2>
       <p>The questions Cheektowaga and Buffalo homeowners ask most about cost, drainage, hot water and fixtures.</p>
       <a class="btn btn-ink" href="sms:+17169978524">Text a question</a>
@@ -764,7 +930,7 @@ p{margin:0;text-wrap:pretty}
   </svg>
   <div class="wrap contact-grid">
     <div>
-      <span class="sec-label mono">§ 04 — Contact</span>
+      <span class="sec-label mono">§ 05 — Contact</span>
       <h2 id="ct-h">We would be honored <em>to serve you.</em></h2>
       <a class="big-phone" href="tel:+17169978524">(716) 997-8524</a>
       <p class="free">Call or text. Free estimates, up-front pricing.</p>

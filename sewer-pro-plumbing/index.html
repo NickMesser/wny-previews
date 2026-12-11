@@ -188,6 +188,15 @@ a{color:inherit}
 .facts{display:flex;flex-wrap:wrap;gap:6px 0;color:var(--mute);margin:0;padding:0;list-style:none}
 .facts li{white-space:nowrap}
 .facts li+li::before{content:"/";margin:0 12px;color:var(--lime-2)}
+/* Google proof line (sits above the docked estimate button) */
+.hero-side{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.stars{display:inline-flex;align-items:center;gap:3px;color:var(--lime);line-height:0}
+.stars svg{width:16px;height:16px;fill:currentColor;flex:none}
+.proof{display:inline-flex;align-items:center;gap:14px;min-height:44px;text-decoration:none;color:var(--bone)}
+.proof-num{font:800 30px/1 var(--f-display);letter-spacing:.01em;padding-left:14px;border-left:1.5px solid rgba(184,240,42,.55)}
+.proof-txt{color:var(--bone-2);border-bottom:1px solid rgba(236,231,219,.3);padding-bottom:3px;transition:color .15s,border-color .15s}
+.proof-txt i{font-style:normal;color:var(--lime-2);margin:0 8px}
+.proof:hover .proof-txt{color:var(--lime);border-color:var(--lime)}
 
 /* docked quick-quote strip */
 .quick{position:relative;background:var(--coal);border-top:1px solid var(--line)}
@@ -286,6 +295,39 @@ section{position:relative}
 .photo-plate .num{padding-bottom:16px}
 .plate.p3{background:linear-gradient(180deg,var(--coal-2),#16201a)}
 
+/* ---------- reviews: field reports ---------- */
+.reviews{padding:clamp(72px,9vw,128px) 0 clamp(64px,8vw,112px);background:var(--ink);border-top:1px solid var(--line)}
+.log{position:relative;border:1px solid var(--line);border-radius:10px;background:#0e1110;overflow:hidden}
+.log::before{content:"";position:absolute;left:0;top:0;height:2px;width:min(38%,420px);background:var(--lime);z-index:1}
+.log-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);gap:1px;background:var(--line)}
+.score{grid-row:span 2;background:var(--coal);padding:26px 28px 28px;display:flex;flex-direction:column}
+.score .lbl{margin:0;color:var(--mute)}
+.score-num{margin:22px 0 0;display:flex;align-items:flex-end;gap:12px;font:900 clamp(120px,13vw,192px)/.78 var(--f-display);letter-spacing:-.02em;color:var(--lime)}
+.score-num small{white-space:nowrap;font:500 13px/1 var(--f-mono);letter-spacing:.14em;color:var(--mute);padding-bottom:6px}
+.score-meta{margin-top:26px}
+.score .stars svg{width:22px;height:22px}
+.score-count{margin:14px 0 0;font:800 34px/1 var(--f-display);text-transform:uppercase;letter-spacing:.01em;color:var(--bone)}
+.score-count span{display:block;margin-top:9px;font:500 12px/1.4 var(--f-mono);letter-spacing:.14em;color:var(--mute)}
+.score-links{margin-top:auto;padding-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+.score-strata{flex:1 1 auto;min-height:40px;margin:26px -28px 0;position:relative}
+.score-strata svg{position:absolute;inset:0;width:100%;height:100%}
+.score-links .btn{padding:0 20px;font-size:14px}
+.fb-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;font:600 14px/1 var(--f-body);text-decoration:none;color:var(--bone-2)}
+.fb-link span{border-bottom:1px solid rgba(236,231,219,.3);padding-bottom:3px}
+.fb-link:hover{color:var(--lime)}
+.fb-link:hover span{border-color:var(--lime)}
+.rep{margin:0;background:#0e1110;padding:24px 28px 24px;display:flex;flex-direction:column;gap:18px}
+.rep-top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--mute)}
+.rep-top b{color:var(--lime);font-weight:500}
+.rep-top .stars svg{width:13px;height:13px}
+.rep blockquote{margin:0;flex:1 1 auto}
+.rep blockquote p{margin:0;font:500 18px/1.55 var(--f-body);color:var(--bone);letter-spacing:-.003em}
+.rep blockquote p::before{content:"\201C";color:var(--lime);margin-left:-.5em;display:inline-block;width:.5em}
+.rep blockquote p::after{content:"\201D";color:var(--lime)}
+.rep figcaption{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding-top:16px;border-top:1px solid var(--line)}
+.rep figcaption strong{font:700 16px/1.2 var(--f-body);color:var(--bone)}
+.rep figcaption span{color:var(--mute)}
+
 /* ---------- area line ---------- */
 .areas{padding:clamp(72px,9vw,120px) 0;background:var(--ink);border-top:1px solid var(--line);overflow:hidden}
 .areas .statement{font:800 clamp(34px,4.4vw,64px)/1 var(--f-display);text-transform:uppercase;margin:0 0 clamp(40px,5vw,64px);max-width:20ch;text-wrap:balance}
@@ -376,6 +418,15 @@ footer a:hover{color:var(--lime)}
   .quick .q-label{display:none}
   .quick .field:first-of-type{padding-left:0}
 }
+@media (max-width:1100px){
+  .log-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .score{grid-column:1/-1;grid-row:auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"lbl lbl lbl" "num meta links";align-items:end;gap:18px 36px;padding:24px 28px}
+  .score .lbl{grid-area:lbl}
+  .score-num{grid-area:num;margin:6px 0 0;font-size:120px}
+  .score-meta{grid-area:meta;margin:0}
+  .score-links{grid-area:links;margin:0;padding:0;border-top:0;justify-content:flex-end}
+  .score-strata{display:none}
+}
 @media (max-width:980px){
   .plates{grid-template-columns:repeat(6,minmax(0,1fr))}
   .p1{grid-column:1/7;grid-row:auto}
@@ -389,6 +440,7 @@ footer a:hover{color:var(--lime)}
   .faq-side{position:static}
   .sec-head{grid-template-columns:1fr}
   .depth{display:none}
+  .hero-sub{grid-template-columns:1fr;gap:22px}
 }
 @media (max-width:760px){
   :root{--hdr:64px}
@@ -409,6 +461,21 @@ footer a:hover{color:var(--lime)}
   .big{font-size:clamp(58px,18.5vw,96px)}
   .hero-sub{grid-template-columns:1fr;margin-top:20px}
   .facts{font-size:11px}
+  .hero-side{gap:8px}
+  .proof{display:inline-grid;grid-template-columns:auto auto;grid-template-areas:"num stars" "num txt";align-items:center;column-gap:14px;row-gap:6px;padding:2px 0}
+  .proof .stars{grid-area:stars}
+  .proof-num{grid-area:num;font-size:44px;padding:0 14px 0 0;border-left:0;border-right:1.5px solid rgba(184,240,42,.55)}
+  .proof-txt{grid-area:txt;font-size:11px;letter-spacing:.12em;justify-self:start}
+  .proof-txt i{margin:0 6px}
+  .log-grid{grid-template-columns:1fr}
+  .score{grid-template-columns:auto minmax(0,1fr);grid-template-areas:"lbl lbl" "num meta" "links links";gap:16px 22px;padding:22px 20px 20px}
+  .score-num{font-size:96px}
+  .score .stars svg{width:18px;height:18px}
+  .score-count{font-size:28px;margin-top:10px}
+  .score-links{justify-content:flex-start;padding-top:10px;border-top:1px solid var(--line)}
+  .rep{padding:22px 20px 20px;gap:16px}
+  .rep blockquote p{font-size:17px}
+  .rep figcaption{flex-direction:column;align-items:flex-start;gap:6px}
   .quick form{grid-template-columns:1fr;min-height:0;padding:8px 0 20px}
   .quick .field{border-right:0;border-bottom:1px solid var(--line);padding:14px 0}
   .quick .field:first-of-type{padding-left:0}
@@ -439,6 +506,7 @@ footer a:hover{color:var(--lime)}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="star" viewBox="0 0 24 24"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.2L12 18l-6.4 3.5 1.4-7.2-5.3-5 7.2-.9z"/></symbol></svg>
 
 <header class="hdr">
   <div class="wrap">
@@ -447,6 +515,7 @@ footer a:hover{color:var(--lime)}
     </a>
     <nav class="nav" aria-label="Primary">
       <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
       <a href="#clear-the-line">How a line clears</a>
       <a href="#areas">Service area</a>
       <a href="#faq">FAQ</a>
@@ -485,11 +554,18 @@ footer a:hover{color:var(--lime)}
     </h1>
     <div class="hero-sub">
       <p>Backed-up sewer, slow drains, a sump pump you don't trust, no hot water. <strong>Sewer Pro Plumbing</strong> handles the work below the lawn and behind the basement wall for homes across Erie &amp; Niagara County.</p>
-      <ul class="facts mono" aria-label="At a glance">
-        <li>30+ years experience</li>
-        <li>Free consultation</li>
-        <li>Erie &amp; Niagara County</li>
-      </ul>
+      <div class="hero-side">
+        <a class="proof" href="https://www.google.com/maps/search/Sewer+Pro+Plumbing+Cheektowaga+NY?hl=en" target="_blank" rel="noopener">
+          <span class="stars" role="img" aria-label="Rated 5.0 out of 5"><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg></span>
+          <span class="proof-num">5.0</span>
+          <span class="proof-txt mono">on Google<i aria-hidden="true">/</i>217 reviews</span>
+        </a>
+        <ul class="facts mono" aria-label="At a glance">
+          <li>30+ years experience</li>
+          <li>Free consultation</li>
+          <li>Erie &amp; Niagara County</li>
+        </ul>
+      </div>
     </div>
   </div>
 
@@ -736,6 +812,63 @@ footer a:hover{color:var(--lime)}
         </div>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section class="reviews" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow mono">Field reports · Google reviews</p>
+        <h2 class="h2" id="rev-h">Word from<br />upstairs.</h2>
+      </div>
+      <p class="lede">The work happens below the lawn. The verdict comes from upstairs: excerpts from Sewer Pro Plumbing's Google reviews, in the customers' own words.</p>
+    </div>
+
+    <div class="log rv">
+      <div class="fig-top mono"><span><b>Report log</b> · Google reviews</span><span>4 of 217 shown · excerpts</span></div>
+      <div class="log-grid">
+        <div class="score">
+          <p class="lbl mono">Google rating</p>
+          <p class="score-num">5.0<small>/ 5</small></p>
+          <div class="score-meta">
+            <span class="stars" role="img" aria-label="Rated 5.0 out of 5"><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg></span>
+            <p class="score-count">217 reviews<span>on Google</span></p>
+          </div>
+          <div class="score-strata" aria-hidden="true"><svg viewBox="0 0 340 120" preserveAspectRatio="none"><g fill="none" stroke="#ece7db" stroke-opacity=".08" stroke-width="1.2" vector-effect="non-scaling-stroke"><path d="M0 22 C 70 14 130 32 200 24 S 300 12 340 20"/><path d="M0 58 C 80 50 150 68 230 58 S 310 48 340 56"/><path d="M0 96 C 60 88 140 104 220 94 S 300 86 340 92"/></g><path d="M0 74 C 90 70 170 80 250 70 S 320 64 340 66" fill="none" stroke="#b8f02a" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="2 8" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg></div>
+          <div class="score-links">
+            <a class="btn btn-lime" href="https://www.google.com/maps/search/Sewer+Pro+Plumbing+Cheektowaga+NY?hl=en" target="_blank" rel="noopener">Read all reviews on Google <span aria-hidden="true">↗</span></a>
+            <a class="fb-link" href="https://www.facebook.com/p/Sewer-Pro-Plumbing-61559385716301/" target="_blank" rel="noopener"><span>Facebook</span> <b aria-hidden="true">↗</b></a>
+          </div>
+        </div>
+
+        <figure class="rep">
+          <div class="rep-top mono"><span><b>01</b> / Sewer line repair</span><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg></span></div>
+          <blockquote><p>Joe is a real pro. … His calm demeanor and confidence made me feel at ease about a stressful sewer line repair. He was the third plumber to assess my sewer and his assessment was right on. I highly recommend.</p></blockquote>
+          <figcaption><strong>Patrick M.</strong><span class="mono">Google review · May 2026</span></figcaption>
+        </figure>
+
+        <figure class="rep">
+          <div class="rep-top mono"><span><b>02</b> / Emergency plumbing</span><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg></span></div>
+          <blockquote><p>Joe and the team were great to work with. We had an emergency plumbing issue at my mother's house and they came over right away to assess and fix the problem. Fair pricing and great work by the team!</p></blockquote>
+          <figcaption><strong>Tim D.</strong><span class="mono">Google review · Oct 2026</span></figcaption>
+        </figure>
+
+        <figure class="rep">
+          <div class="rep-top mono"><span><b>03</b> / Broken sewer tile</span><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg></span></div>
+          <blockquote><p>Joe and his crew were absolutely amazing! They came when they said they would, they go above and beyond what is asked! They even took our garbage out! … We had a broken sewer tile and for all the work we had done the price was very fair.</p></blockquote>
+          <figcaption><strong>Jamiemay K.</strong><span class="mono">Google review · Nov 2026</span></figcaption>
+        </figure>
+
+        <figure class="rep">
+          <div class="rep-top mono"><span><b>04</b></span><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg></span></div>
+          <blockquote><p>Sewer Pro Plumbing came to the rescue! Tyler was professional, efficient and knowledgeable of the work that needed to be done. … Joe Becker provided sound guidance and patience throughout the process. … Sewer Pro is highly recommended.</p></blockquote>
+          <figcaption><strong>Anna S.</strong><span class="mono">Google review · Dec 2026</span></figcaption>
+        </figure>
+      </div>
+    </div>
+    <p class="fig-cap">Excerpts are quoted word for word from public reviews on Sewer Pro Plumbing's Google listing; cuts are marked with an ellipsis (…).</p>
   </div>
 </section>
 

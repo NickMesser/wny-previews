@@ -329,7 +329,74 @@ p{margin:0 0 1em;text-wrap:pretty}
 .ico{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .ico .b{stroke:var(--brass)}
 
-/* ---------- 04 drainage ---------- */
+/* ---------- 04 field reports · Google reviews ---------- */
+/* star row: one element, masked to 5 stars; --fill sets how much is brass (4.6 = 4 stars + .6 of the 5th = 5.6em) */
+.stars{display:inline-block;flex:none;width:6em;height:1em;vertical-align:-.1em;background:linear-gradient(90deg,var(--st-on,var(--brass)) var(--fill,100%),var(--st-off,rgba(141,179,204,.3)) var(--fill,100%));-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 24'%3E%3Cpath d='M12 1.1 14.76 8.8 22.94 9.05 16.47 14.05 18.76 21.9 12 17.3 5.24 21.9 7.53 14.05 1.06 9.05 9.24 8.8z'/%3E%3C/svg%3E") 0 0/1.25em 1em repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 24'%3E%3Cpath d='M12 1.1 14.76 8.8 22.94 9.05 16.47 14.05 18.76 21.9 12 17.3 5.24 21.9 7.53 14.05 1.06 9.05 9.24 8.8z'/%3E%3C/svg%3E") 0 0/1.25em 1em repeat-x}
+.proof{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:500 11px/1.2 var(--mono);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.proof .stars{font-size:13px}
+.proof b{font-weight:700}
+.proof .arr{transition:transform .18s}
+.proof:hover .arr{transform:translate(2px,-2px)}
+.proof-lede{margin-top:14px;color:var(--ivory);border:1px solid rgba(141,179,204,.4);padding:8px 12px;transition:border-color .18s,background-color .18s}
+.proof-lede:hover{border-color:var(--brass);background:rgba(200,155,60,.12)}
+.proof-lede .arr{color:var(--brass-hi)}
+.proof-rail{display:none}
+@media (min-width:1181px){
+  .proof-lede{display:none}
+  .proof-rail{display:flex;justify-content:flex-end;position:absolute;left:0;right:0;bottom:100%;pointer-events:none}
+  .proof-tab{pointer-events:auto;color:var(--navy);background:var(--brass);padding:9px 16px 8px;--st-on:var(--navy);--st-off:rgba(15,29,44,.26);transition:background-color .18s}
+  .proof-tab:hover{background:var(--brass-hi)}
+}
+.sec.vellum{background-color:var(--ivory-2);background-image:var(--grid-light);background-size:120px 120px,120px 120px,24px 24px,24px 24px;border-bottom:1px solid rgba(15,29,44,.2)}
+.rv-head{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:40px}
+.rv-head>*{min-width:0}
+.rv-head .lede{margin:22px 0 0;max-width:600px}
+.gauge{position:relative;background-color:var(--navy);background-image:var(--grid-dark);background-size:96px 96px,96px 96px,24px 24px,24px 24px;color:var(--ivory);padding:16px 24px 24px}
+.gauge::before,.gauge::after{content:"";position:absolute;width:22px;height:22px;border:2px solid var(--brass)}
+.gauge::before{top:-6px;left:-6px;border-right:0;border-bottom:0}
+.gauge::after{bottom:-6px;right:-6px;border-left:0;border-top:0}
+.gauge-top{display:flex;justify-content:space-between;gap:12px;color:var(--cyan-hi);padding-bottom:12px;border-bottom:1px solid rgba(141,179,204,.28)}
+.gauge-read{display:flex;align-items:center;gap:14px 26px;flex-wrap:wrap;margin:22px 0 24px}
+.gauge-num{font:700 clamp(64px,6vw,88px)/.8 var(--display);letter-spacing:-.045em;color:var(--brass)}
+.gauge-num small{font:500 15px var(--mono);letter-spacing:.04em;color:var(--cyan-hi);margin-left:8px}
+.gauge-sub .stars{font-size:24px;display:block}
+.gauge-ct{display:block;margin-top:12px;font:600 17px/1.3 var(--display);color:var(--ivory)}
+.gauge-ct small{display:block;font:500 10.5px/1.6 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--cyan-hi);margin-top:3px}
+.scale{position:relative;height:10px;margin:0 6px 34px;border-bottom:1px solid var(--cyan-hi);background:repeating-linear-gradient(90deg,rgba(141,179,204,.7) 0 1px,transparent 1px 12.5%) left bottom/100% 5px no-repeat,repeating-linear-gradient(90deg,var(--cyan-hi) 0 1px,transparent 1px 25%) left bottom/100% 10px no-repeat;box-shadow:inset -1px 0 0 var(--cyan-hi)}
+.scale::after{content:"";position:absolute;left:0;bottom:-2px;width:var(--v);height:3px;background:var(--brass)}
+.scale::before{content:"";position:absolute;z-index:1;left:var(--v);bottom:-6px;width:9px;height:9px;background:var(--brass);box-shadow:0 0 0 2px var(--navy);transform:translateX(-50%) rotate(45deg)}
+.scale i{position:absolute;top:calc(100% + 8px);font:500 10px/1 var(--mono);font-style:normal;color:var(--cyan-hi);transform:translateX(-50%)}
+.gauge .btn{width:100%;justify-content:space-between}
+.rv-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--navy);background:var(--ivory)}
+.rv-grid>li{min-width:0;display:flex;border-top:1px solid rgba(15,29,44,.2)}
+.rv-grid>li:nth-child(-n+2){border-top:0}
+.rv-grid>li:nth-child(even){border-left:1px solid rgba(15,29,44,.2)}
+.rv{margin:0;width:100%;display:flex;flex-direction:column;padding:24px 30px 22px}
+.rv-meta{display:flex;align-items:center;gap:8px 14px;padding-bottom:14px;margin-bottom:18px;border-bottom:1px dashed rgba(15,29,44,.3)}
+.rv-no{font:700 12px/1 var(--mono);letter-spacing:.06em;color:var(--brass-lo)}
+.rv-tag{font:500 10.5px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.rv-meta .stars{margin-left:auto;font-size:14px;--st-off:rgba(15,29,44,.18)}
+.rv blockquote{margin:0 0 22px}
+.rv blockquote p{margin:0;font:500 clamp(17px,1.3vw,19px)/1.52 var(--display);letter-spacing:-.006em;color:var(--ink)}
+.rv figcaption{margin-top:auto;display:flex;align-items:baseline;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;padding-top:14px;border-top:1px solid rgba(15,29,44,.12)}
+.rv figcaption b{font:600 16px/1.2 var(--display)}
+.rv figcaption span{font:500 10.5px/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.rv-cap a{color:#7A5A14;font-weight:700;text-decoration:none}
+.rv-cap a:hover{color:var(--navy);text-decoration:underline}
+@media (max-width:1020px){
+  .rv-head{grid-template-columns:1fr;align-items:start}
+  .gauge{max-width:560px}
+}
+@media (max-width:720px){
+  .rv-grid{grid-template-columns:1fr}
+  .rv-grid>li:nth-child(2){border-top:1px solid rgba(15,29,44,.2)}
+  .rv-grid>li:nth-child(even){border-left:0}
+  .rv{padding:20px 18px}
+  .gauge{padding:14px 18px 20px}
+  .gauge-top{font-size:10px}
+}
+
+/* ---------- 05 drainage ---------- */
 .dr-grid{display:grid;grid-template-columns:1.75fr 1fr;gap:clamp(24px,3.5vw,52px);align-items:start}
 .dr-grid>*,.story-grid>*,.faq-grid>*,.sim-head>*,.svc-head>*,.dossier>*{min-width:0}
 .dr-fig{margin:0;border:1px solid var(--navy);background:var(--ivory);position:sticky;top:104px}
@@ -363,7 +430,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .dr-item[aria-pressed="true"]{background:rgba(200,155,60,.1)}
 .dr-cta{margin-top:22px}
 
-/* ---------- 05 story + map ---------- */
+/* ---------- 06 story + map ---------- */
 .story-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:clamp(32px,5vw,84px);align-items:start}
 .emblem{position:relative;width:min(330px,80%);margin:0 0 30px -6px}
 .emblem img{width:100%;height:auto;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
@@ -409,7 +476,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .axis span{position:absolute;top:6px;transform:translateX(-50%)}
 .axis span::before{content:"";position:absolute;left:50%;top:-8px;height:6px;width:1px;background:var(--cyan-hi)}
 
-/* ---------- 06 FAQ ---------- */
+/* ---------- 07 FAQ ---------- */
 .faq-grid{display:grid;grid-template-columns:1fr 1.7fr;gap:clamp(32px,6vw,96px);align-items:start}
 .faq-side{position:sticky;top:110px}
 .faq-side .lede{margin:18px 0 26px}
@@ -427,7 +494,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 .faq-list .a{padding:0 38px 26px 70px;color:var(--ink-2);font-size:16.5px;line-height:1.65}
 .faq-list .a p{margin:0}
 
-/* ---------- 07 close ---------- */
+/* ---------- 08 close ---------- */
 .close{position:relative;background:linear-gradient(180deg,#D3A748,#C89B3C 40%,#BB8E31);color:var(--navy);padding:clamp(64px,8vw,112px) 0 clamp(56px,7vw,96px);overflow:hidden}
 .close::before{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:repeating-linear-gradient(90deg,rgba(15,29,44,.55) 0 1px,transparent 1px 12px) top left/auto 10px repeat-x,repeating-linear-gradient(90deg,rgba(15,29,44,.75) 0 1.5px,transparent 1.5px 120px) top left/auto 22px repeat-x}
 .close .sheet{color:var(--navy)}
@@ -484,7 +551,7 @@ p{margin:0 0 1em;text-wrap:pretty}
 /* ---------- responsive ---------- */
 @media (max-width:1380px){
   .nav{gap:20px}
-  .nav a:nth-child(4){display:none}
+  .nav a:nth-child(5){display:none}
 }
 @media (max-width:1260px){
   .nav{display:none}
@@ -595,6 +662,7 @@ p{margin:0 0 1em;text-wrap:pretty}
     <nav class="nav" aria-label="Primary">
       <a href="#trenchless">Trenchless</a>
       <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
       <a href="#drainage">Drainage</a>
       <a href="#story">Veteran Story</a>
       <a href="#faq">FAQ</a>
@@ -619,6 +687,7 @@ p{margin:0 0 1em;text-wrap:pretty}
       <div class="hero-lede">
         <p>Cracked, root-filled sewer line? Kevin's relines it from the inside with C.I.P.P. — minimal excavation, so the driveway and lawn stay put.</p>
         <ul class="ticks"><li>USAF veteran-owned</li><li>Family-operated</li><li>Licensed &amp; insured</li><li>Free estimates</li></ul>
+        <a class="proof proof-lede" href="https://www.google.com/maps/search/Kevins+Plumbing+and+Heating+Amherst+NY?hl=en" target="_blank" rel="noopener"><span class="stars" role="img" aria-label="Rated 4.6 out of 5" style="--fill:5.6em"></span><span><b>4.6</b> on Google · 53 reviews</span><span class="arr" aria-hidden="true">↗</span></a>
       </div>
     </div>
   </div>
@@ -781,6 +850,7 @@ p{margin:0 0 1em;text-wrap:pretty}
   </div>
 
   <div class="strip-band">
+    <div class="wrap proof-rail"><a class="proof proof-tab" href="https://www.google.com/maps/search/Kevins+Plumbing+and+Heating+Amherst+NY?hl=en" target="_blank" rel="noopener"><span class="stars" role="img" aria-label="Rated 4.6 out of 5" style="--fill:5.6em"></span><span><b>4.6</b> on Google · 53 reviews</span><span class="arr" aria-hidden="true">↗</span></a></div>
     <form class="wrap strip" id="stripForm" novalidate>
       <div class="strip-title"><b>Free estimate</b><small>3 fields · licensed &amp; insured</small></div>
       <div class="fld"><label for="s-name">Name</label><input id="s-name" name="name" autocomplete="name" placeholder="Your name" required /></div>
@@ -983,10 +1053,55 @@ p{margin:0 0 1em;text-wrap:pretty}
   </div>
 </section>
 
-<!-- ================= 04 DRAINAGE ================= -->
+<!-- ================= 04 FIELD REPORTS · GOOGLE REVIEWS ================= -->
+<section class="sec vellum" id="reviews" aria-labelledby="rv-h">
+  <div class="wrap">
+    <div class="sheet mono"><b>A-04</b> Field reports · Google reviews</div>
+    <div class="rv-head">
+      <div>
+        <h2 class="h2" id="rv-h">After-action reports from <span class="b">the people who called.</span></h2>
+        <p class="lede">Sewer lines, a sump pump emergency and a clogged tub drain, in the customers' own words — quoted from Kevin's Google reviews, with cuts marked by an ellipsis.</p>
+      </div>
+      <div class="gauge">
+        <div class="gauge-top mono"><span>Google rating</span><span>As of Dec 2026</span></div>
+        <div class="gauge-read">
+          <span class="gauge-num">4.6<small>/ 5</small></span>
+          <span class="gauge-sub"><span class="stars" role="img" aria-label="Rated 4.6 out of 5" style="--fill:5.6em"></span><span class="gauge-ct">53 Google reviews<small>Kevin's Plumbing &amp; Heating Inc · Amherst</small></span></span>
+        </div>
+        <div class="scale" style="--v:90%" aria-hidden="true"><i style="left:0">1</i><i style="left:25%">2</i><i style="left:50%">3</i><i style="left:75%">4</i><i style="left:100%">5</i></div>
+        <a class="btn btn-brass" href="https://www.google.com/maps/search/Kevins+Plumbing+and+Heating+Amherst+NY?hl=en" target="_blank" rel="noopener">Read all 53 reviews on Google <span class="arr" aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <ol class="rv-grid" aria-label="Google review excerpts">
+      <li><figure class="rv">
+        <div class="rv-meta"><span class="rv-no">R.01</span><span class="rv-tag">Sump pump emergency</span><span class="stars" role="img" aria-label="Rated 5 out of 5"></span></div>
+        <blockquote><p>“… We had a sump pump emergency—Kevin came by within the hour, diagnosed the problem, gave me a quote on the spot, and came back the next morning to fix. He and his team were kind, capable, professional, and respectful. …”</p></blockquote>
+        <figcaption><b>Jennifer L.</b><span>Google review · Apr 2026</span></figcaption>
+      </figure></li>
+      <li><figure class="rv">
+        <div class="rv-meta"><span class="rv-no">R.02</span><span class="rv-tag">Cast iron sewer line replacement</span><span class="stars" role="img" aria-label="Rated 5 out of 5"></span></div>
+        <blockquote><p>“Our cast iron main sewer line was routinely clogging. … He came over showed me exactly what the problem was and discussed solutions. … They took care of all permits, inspections, etc… the trap was replaced as well as the old cast iron line. The work was done neatly and thoroughly. …”</p></blockquote>
+        <figcaption><b>Erik Z.</b><span>Google review · Jun 2026</span></figcaption>
+      </figure></li>
+      <li><figure class="rv">
+        <div class="rv-meta"><span class="rv-no">R.03</span><span class="rv-tag">Sewer line camera inspection</span><span class="stars" role="img" aria-label="Rated 5 out of 5"></span></div>
+        <blockquote><p>“… Scott and Max were great technicians and did an excellent job explaining everything and answering all of my questions. They made the whole process easy and reassuring. The pricing was also very fair and reasonable. …”</p></blockquote>
+        <figcaption><b>Aaron K.</b><span>Google review · Oct 2026</span></figcaption>
+      </figure></li>
+      <li><figure class="rv">
+        <div class="rv-meta"><span class="rv-no">R.04</span><span class="rv-tag">Clogged tub drain</span><span class="stars" role="img" aria-label="Rated 5 out of 5"></span></div>
+        <blockquote><p>“… Kevin was responsive, knowledgeable, polite, and showed up when he said he would. He kept us informed of the situation, fixed the problem quickly, and gave us a very fair price. Good people are difficult to find. Would highly recommend.”</p></blockquote>
+        <figcaption><b>Philip R.</b><span>Google review · Aug 2026</span></figcaption>
+      </figure></li>
+    </ol>
+    <div class="figcap mono rv-cap"><span>Quoted word for word · cuts marked …</span><a href="https://www.google.com/maps/search/Kevins+Plumbing+and+Heating+Amherst+NY?hl=en" target="_blank" rel="noopener">4 of 53 shown · Read all on Google ↗</a></div>
+  </div>
+</section>
+
+<!-- ================= 05 DRAINAGE ================= -->
 <section class="sec paper" id="drainage" aria-labelledby="dr-h">
   <div class="wrap">
-    <div class="sheet mono"><b>A-04</b> Site drainage &amp; water service · WNY spring thaw</div>
+    <div class="sheet mono"><b>A-05</b> Site drainage &amp; water service · WNY spring thaw</div>
     <div class="dr-grid">
       <figure class="dr-fig" id="drFig">
         <div class="dr-scroll">
@@ -1085,7 +1200,7 @@ p{margin:0 0 1em;text-wrap:pretty}
           <g class="hs" tabindex="0" role="button" data-k="water" aria-label="Curb box and water service" transform="translate(780 236)"><circle r="13"/><text>5</text></g>
         </svg>
         </div>
-        <div class="figcap mono" style="border:0;border-top:1px solid var(--navy)"><span class="dr-hint" style="display:none;color:var(--brass-lo)">← swipe the drawing →</span><span>Fig. 4 — Residential site cutaway · not to scale</span><span>Tap 1–5 to isolate a system</span></div>
+        <div class="figcap mono" style="border:0;border-top:1px solid var(--navy)"><span class="dr-hint" style="display:none;color:var(--brass-lo)">← swipe the drawing →</span><span>Fig. 5 — Residential site cutaway · not to scale</span><span>Tap 1–5 to isolate a system</span></div>
       </figure>
 
       <div class="dr-aside">
@@ -1105,10 +1220,10 @@ p{margin:0 0 1em;text-wrap:pretty}
   </div>
 </section>
 
-<!-- ================= 05 STORY + MAP ================= -->
+<!-- ================= 06 STORY + MAP ================= -->
 <section class="sec dark" id="story" aria-labelledby="st-h">
   <div class="wrap">
-    <div class="sheet mono"><b>A-05</b> Owner record · service area · hours</div>
+    <div class="sheet mono"><b>A-06</b> Owner record · service area · hours</div>
     <div class="story-grid">
       <div class="story">
         <div class="emblem"><img src="assets/logo-light.png" alt="Kevin's Plumbing hexagonal emblem" width="720" height="484" loading="lazy" /></div>
@@ -1125,7 +1240,7 @@ p{margin:0 0 1em;text-wrap:pretty}
       <div>
         <figure class="mapplate">
           <img src="assets/photo-2-web.jpg" alt="Kevin's Plumbing service area map: Wheatfield, Tonawanda, Amherst, Clarence, Williamsville, Buffalo, Cheektowaga, Depew, Lackawanna, West Seneca, Hamburg and Orchard Park" width="1600" height="1067" loading="lazy" />
-          <figcaption class="mono"><span>Fig. 5 — Service area · Erie &amp; Niagara counties</span><span>12 communities</span></figcaption>
+          <figcaption class="mono"><span>Fig. 6 — Service area · Erie &amp; Niagara counties</span><span>12 communities</span></figcaption>
         </figure>
         <div class="towns-h"><b>Pick your town — we'll pre-fill the estimate.</b><span class="mono">Tap a town</span></div>
         <div class="towns" id="towns"></div>
@@ -1144,10 +1259,10 @@ p{margin:0 0 1em;text-wrap:pretty}
   </div>
 </section>
 
-<!-- ================= 06 FAQ ================= -->
+<!-- ================= 07 FAQ ================= -->
 <section class="sec paper" id="faq" aria-labelledby="faq-h">
   <div class="wrap">
-    <div class="sheet mono"><b>A-06</b> Field questions · Amherst &amp; WNY</div>
+    <div class="sheet mono"><b>A-07</b> Field questions · Amherst &amp; WNY</div>
     <div class="faq-grid">
       <div class="faq-side">
         <h2 class="h2" id="faq-h">What Amherst homeowners <span class="b">ask first.</span></h2>
@@ -1180,10 +1295,10 @@ p{margin:0 0 1em;text-wrap:pretty}
   </div>
 </section>
 
-<!-- ================= 07 CLOSE ================= -->
+<!-- ================= 08 CLOSE ================= -->
 <section class="close" aria-labelledby="cl-h">
   <div class="wrap">
-    <div class="sheet mono"><b>A-07</b> One call starts the free estimate</div>
+    <div class="sheet mono"><b>A-08</b> One call starts the free estimate</div>
     <h2 class="close-h" id="cl-h">Fix the line. Keep the driveway.</h2>
     <a class="bigphone" href="tel:+17168689818">(716) 868-9818</a>
     <div class="close-row">

@@ -172,9 +172,9 @@ p{margin:0;text-wrap:pretty}
 .brand img{width:232px;height:auto;flex:none;max-width:none}
 .brand-sub{display:block;font:italic 400 13.5px/1.3 var(--serif);color:var(--muted);border-left:1px solid var(--rule);padding-left:14px;white-space:nowrap}
 .nav{justify-self:center}
-.nav ul{list-style:none;display:flex;gap:4px;margin:0;padding:0}
-.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;white-space:nowrap;font:500 14.5px/1 var(--sans);text-decoration:none;color:var(--ink);position:relative}
-.nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:8px;height:1px;background:var(--copper);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav ul{list-style:none;display:flex;gap:2px;margin:0;padding:0}
+.nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 9px;white-space:nowrap;font:500 14.5px/1 var(--sans);text-decoration:none;color:var(--ink);position:relative}
+.nav a::after{content:"";position:absolute;left:9px;right:9px;bottom:8px;height:1px;background:var(--copper);transform:scaleX(0);transform-origin:left;transition:transform .25s}
 .nav a:hover::after{transform:scaleX(1)}
 .head-actions{display:flex;align-items:center;gap:20px}
 .head-tel{text-decoration:none;text-align:right;line-height:1.1;display:flex;flex-direction:column;justify-content:center;min-height:44px}
@@ -253,7 +253,7 @@ p{margin:0;text-wrap:pretty}
 .plate-fig{margin:0;position:relative;background:var(--cream);padding:clamp(22px,3.5vw,52px);box-shadow:inset 0 0 0 1px var(--rule),inset 0 0 0 10px var(--cream),inset 0 0 0 11px rgba(21,28,64,.12)}
 .plate-fig img{width:100%;height:auto;margin:auto}
 .plate-fig figcaption{position:absolute;left:clamp(22px,3.5vw,52px);top:clamp(18px,2.6vw,34px);font:600 10.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
-.plate-fig .tick{position:absolute;width:14px;height:14px;border-color:var(--copper);border-style:solid}
+.plate-fig .tick,.letters-frame .tick{position:absolute;width:14px;height:14px;border-color:var(--copper);border-style:solid}
 .tick.tl{left:18px;top:18px;border-width:1.5px 0 0 1.5px}.tick.tr{right:18px;top:18px;border-width:1.5px 1.5px 0 0}
 .tick.bl{left:18px;bottom:18px;border-width:0 0 1.5px 1.5px}.tick.br{right:18px;bottom:18px;border-width:0 1.5px 1.5px 0}
 .plate-cap{position:relative;z-index:2;background:var(--paper);padding:clamp(26px,3vw,40px);border-top:1px solid var(--ink)}
@@ -365,6 +365,34 @@ p{margin:0;text-wrap:pretty}
 #house .xfer-flag{opacity:0}
 #house[data-state="transfer"] .xfer-flag{opacity:1;animation:blink .5s steps(2) infinite}
 
+/* ---------- reviews (letters) ---------- */
+.letters{padding:clamp(80px,10vw,130px) 0 0}
+.letters-head{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:end;margin-bottom:clamp(32px,4vw,52px)}
+.letters-title{grid-column:1/8}
+.letters-head h2{font:400 clamp(38px,4.2vw,62px)/1.02 var(--display);letter-spacing:-.01em;margin-top:18px}
+.letters-head h2 em{font-family:var(--serif);font-size:.86em;color:var(--copper-ink)}
+.letters-note{grid-column:9/13;border-left:1px solid var(--rule);padding-left:20px}
+.letters-note p{font-size:16px;color:var(--muted)}
+.letters-note .plate-link{margin-top:10px}
+.letters-frame{position:relative;margin:0;background:var(--cream);padding:clamp(58px,5.4vw,78px) clamp(26px,3.5vw,52px) clamp(30px,3.5vw,48px);box-shadow:inset 0 0 0 1px var(--rule),inset 0 0 0 10px var(--cream),inset 0 0 0 11px rgba(21,28,64,.12)}
+.letters-frame .cap{position:absolute;left:clamp(26px,3.5vw,52px);top:clamp(22px,2.6vw,34px);margin:0;font:600 10.5px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.letters-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.letters-list > li{display:flex}
+.letter{margin:0;flex:1;display:flex;flex-direction:column;padding:0 clamp(20px,2.6vw,40px);border-left:1px solid var(--rule)}
+.letters-list > li:first-child .letter{padding-left:0;border-left:0}
+.letters-list > li:last-child .letter{padding-right:0}
+.letter-tag{font:italic 400 17px/1.25 var(--serif);color:var(--copper-ink);display:flex;align-items:center;gap:12px}
+.letter-tag::after{content:"";flex:0 0 36px;height:1px;background:var(--copper)}
+.letter blockquote{margin:18px 0 28px;font:italic 400 18.5px/1.55 var(--serif);color:var(--ink)}
+.letter blockquote p{text-indent:-.42em}
+.letter blockquote p::before{content:"\201C"}
+.letter blockquote p::after{content:"\201D"}
+.letter figcaption{margin-top:auto;padding-top:14px;border-top:1px solid var(--ink);display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 12px}
+.letter figcaption b{font:400 24px/1.1 var(--display);font-weight:400}
+.letter figcaption small{grid-column:1/-1;font:600 10.5px/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.stars{display:inline-flex;gap:3px;color:var(--copper)}
+.stars svg{width:13px;height:13px;fill:currentColor}
+
 /* ---------- FAQ ---------- */
 .faq{padding:clamp(80px,10vw,140px) 0}
 .faq-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
@@ -443,10 +471,9 @@ body.drawer-open .drawer{transition:transform .38s cubic-bezier(.2,.8,.2,1),visi
 /* ---------- sticky mobile bar ---------- */
 .mbar{display:none}
 
-@media (max-width:1460px){
-  .brand-sub{display:none}
-}
-@media (max-width:1240px){
+/* sub-brand label hidden: with seven nav links it collides with the nav at every desktop width */
+.brand-sub{display:none}
+@media (max-width:1320px){
   .masthead .wrap{grid-template-columns:1fr auto;min-height:72px;gap:12px}
   .nav{display:none;grid-column:1/-1;justify-self:stretch;padding-bottom:12px}
   .nav.open{display:block}
@@ -454,6 +481,7 @@ body.drawer-open .drawer{transition:transform .38s cubic-bezier(.2,.8,.2,1),visi
   .nav a{min-height:48px;font-size:17px;padding:0;border-bottom:1px solid var(--rule);display:flex}
   .nav a::after{display:none}
   .menu-btn{display:inline-flex;align-items:center;justify-content:center;min-width:48px;min-height:44px;border:1px solid var(--ink);background:transparent;border-radius:2px;font:600 13px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:0 12px;cursor:pointer}
+  .letter blockquote{font-size:17.5px}
 }
 @media (max-width:1020px){
   :root{--head-h:72px}
@@ -487,6 +515,13 @@ body.drawer-open .drawer{transition:transform .38s cubic-bezier(.2,.8,.2,1),visi
   .plate-2 .plate-cap{background:var(--paper);padding-left:clamp(26px,3vw,40px)}
   .plate-3 .aside{grid-column:1/-1}
   .outage-intro,.house-fig,.console{grid-column:1/-1}
+  .letters-title,.letters-note{grid-column:1/-1}
+  .letters-note{margin-top:22px}
+  .letters-list{grid-template-columns:1fr}
+  .letter{padding:28px 0 0;margin-top:28px;border-left:0;border-top:1px solid var(--rule)}
+  .letters-list > li:first-child .letter{padding-top:0;margin-top:0;border-top:0}
+  .letter blockquote{max-width:58ch;margin:14px 0 22px}
+  .letter figcaption{max-width:58ch}
   .faq-side,.faq-list{grid-column:1/-1;position:static}
   .faq-list{margin-top:36px}
   .office-lead,.office-dl{grid-column:1/-1}
@@ -526,6 +561,8 @@ body.drawer-open .drawer{transition:transform .38s cubic-bezier(.2,.8,.2,1),visi
   .plate-3 .split{grid-template-columns:1fr}
   .console{padding:20px}
   .house-fig figcaption{flex-direction:column;gap:4px}
+  .letters-frame{padding:54px 24px 44px}
+  .letters-frame .cap{left:40px;top:24px}
   .faq-list summary{grid-template-columns:30px 1fr 32px}
   .faq-list .a{padding:0 0 24px 42px}
   .office-dl div{grid-template-columns:1fr;gap:4px}
@@ -565,6 +602,7 @@ body.drawer-open .drawer{transition:transform .38s cubic-bezier(.2,.8,.2,1),visi
         <li><a href="#hvac">HVAC</a></li>
         <li><a href="#plumbing">Plumbing</a></li>
         <li><a href="#outage">Outage planner</a></li>
+        <li><a href="#reviews">Reviews</a></li>
         <li><a href="#questions">Questions</a></li>
         <li><a href="#office">Contact</a></li>
       </ul>
@@ -904,6 +942,50 @@ body.drawer-open .drawer{transition:transform .38s cubic-bezier(.2,.8,.2,1),visi
     </div>
   </section>
 
+  <section class="letters" id="reviews" aria-labelledby="reviews-title">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="star" viewBox="0 0 20 20"><path d="M10 1.3l2.55 5.53 6.05.72-4.47 4.13 1.19 5.97L10 14.68l-5.32 2.97 1.19-5.97L1.4 7.55l6.05-.72z"/></symbol></svg>
+    <div class="wrap">
+      <header class="letters-head">
+        <div class="letters-title">
+          <p class="eyebrow">In their words</p>
+          <h2 id="reviews-title">The work, <em>as customers tell it.</em></h2>
+        </div>
+        <div class="letters-note">
+          <p>From reviews left on the company&rsquo;s Google listing, quoted as written.</p>
+          <a class="plate-link" href="https://www.google.com/maps/search/Matthew+Kandefer+Plumbing+Tonawanda+NY?hl=en" target="_blank" rel="noopener">Read reviews on Google <span aria-hidden="true">&nearr;</span><span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+      </header>
+
+      <div class="letters-frame">
+        <span class="tick tl"></span><span class="tick tr"></span><span class="tick bl"></span><span class="tick br"></span>
+        <p class="cap">Google reviews</p>
+        <ul class="letters-list">
+          <li>
+            <figure class="letter">
+              <p class="letter-tag">Furnace replacement</p>
+              <blockquote><p>I Needed a furnace replacement ASAP- got great service, was the best of three quotes, installers cleaned up everything nice, and got a follow up just to ensure I was satisfied. And I absolutely was!</p></blockquote>
+              <figcaption><b>Michael W.</b><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg></span><small>Google review &middot; 2024</small></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="letter">
+              <p class="letter-tag">Plugged sewer line</p>
+              <blockquote><p>Outstanding service, sewer line was plugged called them, they had a plumber at my house quickly. He was courteous and took care of the problem quickly and cleaned up when done. Outstanding will highly recommend</p></blockquote>
+              <figcaption><b>Tom W.</b><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg></span><small>Google review &middot; 2019</small></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="letter">
+              <p class="letter-tag">HVAC &amp; water heater</p>
+              <blockquote><p>They did a great job! I would recommend them to anyone looking to have quality work done on their home. They installed a total HVAC system and a hot water heater in my home. Quality work with quality products. I couldn&rsquo;t be happier.</p></blockquote>
+              <figcaption><b>Jay M.</b><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg><svg aria-hidden="true"><use href="#star"/></svg></span><small>Google review &middot; 2019</small></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <section class="faq" id="questions" aria-labelledby="faq-title">
     <div class="wrap faq-grid">
       <div class="faq-side">
@@ -960,7 +1042,7 @@ body.drawer-open .drawer{transition:transform .38s cubic-bezier(.2,.8,.2,1),visi
 <footer>
   <div class="wrap">
     <img src="assets/logo.png" width="368" height="70" alt="Matthew Kandefer Plumbing &amp; Heating Inc." loading="lazy" />
-    <nav aria-label="Footer"><a href="#generators">Generators</a><a href="#hvac">HVAC</a><a href="#plumbing">Plumbing</a><a href="#outage">Outage planner</a><a href="#questions">Questions</a><a href="tel:+17168938376">716-893-8376</a></nav>
+    <nav aria-label="Footer"><a href="#generators">Generators</a><a href="#hvac">HVAC</a><a href="#plumbing">Plumbing</a><a href="#outage">Outage planner</a><a href="#reviews">Reviews</a><a href="#questions">Questions</a><a href="tel:+17168938376">716-893-8376</a></nav>
     <p>&copy; <span id="yr">2026</span> Matthew Kandefer Plumbing &amp; Heating Inc. &middot; 79 Fillmore Ave, Tonawanda, NY 14150</p>
   </div>
 </footer>

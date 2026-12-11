@@ -190,6 +190,15 @@
     .hero-call strong{display:block;font-family:var(--display);font-stretch:70%;font-weight:800;font-size:clamp(34px,3.2vw,50px);line-height:1;margin-top:6px;font-variant-numeric:tabular-nums;letter-spacing:.005em;white-space:nowrap;transition:color .2s}
     .hero-call:hover strong{color:var(--red)}
     .hero-call strong span{color:var(--red)}
+    /* Google proof line under the call block */
+    .proof{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 12px;margin-top:14px;padding-top:10px;border-top:1px solid var(--rule-2);font-size:11px;color:var(--muted);transition:color .2s}
+    .proof-l{display:inline-flex;align-items:center;gap:9px;color:var(--ink-2)}
+    .proof b{color:var(--ink);font-weight:600}
+    .proof:hover,.proof:hover .proof-l{color:var(--red)}
+    .stars{display:inline-flex;flex:none;line-height:0}
+    .stars svg{display:block;height:12px;width:auto;aspect-ratio:136/24}
+    .stars.s4 svg{aspect-ratio:108/24}
+    .st-on{fill:var(--red)}
 
     .hero-plate{position:relative;background:var(--carbon);color:var(--bone);min-width:0}
     .plate-tag{position:absolute;right:var(--pad);top:clamp(24px,3.4vh,40px);margin:0;text-align:right;color:rgba(244,242,236,.6);line-height:1.6}
@@ -374,6 +383,37 @@
     .map-read strong{font-family:var(--display);font-stretch:66%;font-weight:800;font-size:30px;text-transform:uppercase;line-height:1}
     .map-foot .btn-red{min-height:auto;border-radius:0}
 
+    /* ============ FIELD REPORTS (GOOGLE REVIEWS) ============ */
+    .rv-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(28px,4vw,64px);margin-top:clamp(28px,3.4vw,48px)}
+    .rv-plate{position:sticky;top:calc(var(--hdr) + 28px);align-self:start;border:1px solid var(--rule-d2);background:var(--carbon-2)}
+    .rv-top{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--rule-d2);color:rgba(244,242,236,.6)}
+    .rv-top b{color:var(--red-2);font-weight:600}
+    .rg{margin:30px auto 4px;width:min(84%,330px)}
+    .rg svg{display:block;width:100%;height:auto;overflow:visible}
+    .rg text{font-family:var(--mono)}
+    .rg .rg-num{font-family:var(--display);font-stretch:62%;font-weight:800}
+    .rv-score{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;padding:0 20px 26px;color:rgba(244,242,236,.72)}
+    .rv-score b{color:var(--bone);font-weight:600}
+    .rv-score .stars svg{height:16px}
+    .dark .st-on{fill:var(--red-2)}
+    .rv-fb{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 16px;border-top:1px solid var(--rule-d2);color:rgba(244,242,236,.78);transition:background .2s,color .2s}
+    .rv-fb b{color:var(--bone);font-weight:600}
+    .rv-fb:hover{background:var(--carbon-3);color:var(--bone)}
+    .rv-fb .ar{color:var(--red-2)}
+    .rv-all{display:flex;width:100%;justify-content:space-between;min-height:62px;padding:0 20px}
+    .rv-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule-d2)}
+    .rv{display:grid;grid-template-columns:62px minmax(0,1fr) 150px;grid-template-areas:"n q t";gap:0 14px;align-items:baseline;padding:28px 0 26px;border-bottom:1px solid var(--rule-d)}
+    .rv-n{grid-area:n;font-family:var(--mono);font-size:14px;font-weight:500;letter-spacing:.06em;color:var(--red-2)}
+    .rv-t{grid-area:t;justify-self:end;text-align:right;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(244,242,236,.55);line-height:1.5}
+    .rv-q{grid-area:q;margin:0;min-width:0}
+    .rv-q blockquote{margin:0}
+    .rv-q blockquote p{margin:0;font-size:clamp(17.5px,1.38vw,21px);line-height:1.45;font-weight:500;letter-spacing:-.003em;color:var(--bone);text-indent:-.42em;max-width:58ch}
+    .rv-by{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:14px;color:rgba(244,242,236,.55);font-size:11px}
+    .rv-by b{color:var(--bone);font-weight:600}
+    .rv-by .stars svg{height:11px}
+    .rv-note{margin:18px 0 0;font-size:13.5px;color:rgba(244,242,236,.5)}
+    .rv-note a{color:var(--bone);border-bottom:1px solid var(--red);font-weight:600}
+
     /* ============ FAQ ============ */
     .faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(28px,4vw,64px);border-top:1px solid var(--ink);padding-top:clamp(56px,7vw,110px)}
     .faq-side{position:sticky;top:calc(var(--hdr) + 32px);align-self:start}
@@ -453,12 +493,29 @@
     .mbar{display:none}
 
     /* ============ RESPONSIVE ============ */
+    /* header: keep the five-item nav on one line as the bar narrows */
+    @media (max-width:1599px){
+      .brand-meta span{display:none}
+      .nav{gap:clamp(16px,1.9vw,34px)}
+    }
+    @media (max-width:1439px){ .brand-meta{display:none} }
+    @media (max-width:1300px){
+      .nav{display:none}
+      .hdr{grid-template-columns:auto 1fr}
+      .hdr-r{justify-self:end}
+      .brand-meta{display:flex}
+      .brand-meta span{display:block}
+    }
     @media (max-width:1180px){
       .nav{display:none}
       .hdr{grid-template-columns:auto 1fr}
       .hdr-r{justify-self:end}
       .rdb{grid-template-columns:minmax(180px,auto) 1fr 1fr 1.2fr auto}
       .rdb-lab b{font-size:24px}
+    }
+    @media (max-width:1180px){
+      .rv{grid-template-columns:52px minmax(0,1fr);grid-template-areas:"n t" "n q";gap:0 12px}
+      .rv-t{justify-self:start;text-align:left;margin-bottom:8px}
     }
     @media (max-width:980px){
       :root{--hdr:66px}
@@ -497,6 +554,10 @@
       .melt-legend{grid-template-columns:1fr}
       .melt-legend div{border-right:0!important;border-bottom:1px solid var(--rule-d)!important}
       .melt-legend div:last-child{border-bottom:0!important}
+      .rv-grid{grid-template-columns:1fr}
+      .rv-plate{position:relative;top:auto}
+      .rg{width:min(72vw,300px)}
+      .rv{grid-template-columns:40px minmax(0,1fr);gap:0 10px;padding:22px 0}
       .cov-grid,.faq-grid{grid-template-columns:1fr}
       .faq-side{position:static}
       .map-wrap{order:-1}
@@ -538,6 +599,7 @@
   </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><path id="stp" d="M12 1.15L14.82 9.27L23.41 9.44L16.57 14.63L19.05 22.86L12 17.95L4.95 22.86L7.43 14.63L0.59 9.44L9.18 9.27Z" /></defs></svg>
 
 <header class="hdr" id="top">
   <a class="brand" href="#top" aria-label="Delta P NY — home">
@@ -548,7 +610,8 @@
     <a href="#services"><i>01</i>Services</a>
     <a href="#snow-melt"><i>02</i>Snow-Melt</a>
     <a href="#coverage"><i>03</i>Coverage</a>
-    <a href="#faq"><i>04</i>FAQ</a>
+    <a href="#reviews"><i>04</i>Reviews</a>
+    <a href="#faq"><i>05</i>FAQ</a>
   </nav>
   <div class="hdr-r">
     <div class="clock" title="Live Buffalo, NY time">
@@ -576,10 +639,16 @@
     </h1>
     <div class="hero-foot">
       <p class="hero-sub">Rapidly deploying expert technicians for plumbing emergencies — plus residential and commercial plumbing, heating, and air conditioning across Western New York. Serving the community for 24 years.</p>
-      <a class="hero-call" href="tel:+17163085213">
-        <span class="mono"><span>Mon–Sun · 24 Hours</span><span>Tap to call →</span></span>
-        <strong>(716) 308-5213</strong>
-      </a>
+      <div class="hero-act">
+        <a class="hero-call" href="tel:+17163085213">
+          <span class="mono"><span>Mon–Sun · 24 Hours</span><span>Tap to call →</span></span>
+          <strong>(716) 308-5213</strong>
+        </a>
+        <a class="proof mono" href="https://www.google.com/maps/place/Delta+P+Plumbing+Heating+and+Air+Conditioning+Inc/@42.9681379,-79.1310946,11z/data=!4m10!1m2!2m1!1sDelta+P+NY+Buffalo+NY!3m6!1s0x2d252c7dbc0d3533:0x70b682cbe7f16b03!8m2!3d42.9681379!4d-78.826224!15sChVEZWx0YSBQIE5ZIEJ1ZmZhbG8gTllaFyIVZGVsdGEgcCBueSBidWZmYWxvIG55kgEHcGx1bWJlcpoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQycHNlbGt6YUc5WmEzZzBXakpXVWxFeFpESk5NbWMxVGtWT1RscFlZeEFC4AEA-gEECCEQSA!16s%2Fg%2F11y6x81rgv?hl=en&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">
+          <span class="proof-l"><span class="stars s4" role="img" aria-label="Rated 4.8 out of 5"><svg viewBox="0 0 108 24" aria-hidden="true" focusable="false"><g class="st-on"><use href="#stp" /><use href="#stp" x="28" /><use href="#stp" x="56" /><use href="#stp" x="84" /></g></svg></span><span><b>4.8</b> on Google</span></span>
+          <span>148 reviews <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
     </div>
   </div>
 
@@ -942,11 +1011,93 @@
   </div>
 </section>
 
+<!-- ================= FIELD REPORTS (GOOGLE REVIEWS) ================= -->
+<section class="sec dark" id="reviews" aria-labelledby="rev-h">
+  <div class="sec-h">
+    <div>
+      <p class="kicker mono"><b>04</b> Plate IV — Field reports · Google reviews</p>
+      <h2 class="disp" id="rev-h">The work,<br />on the record.</h2>
+    </div>
+    <p class="lede">Delta P holds a 4.8 out of 5 rating across 148 Google reviews. Five of them below, quoted word for word — from commercial emergency work to a tankless water heater and a broken sewer line.</p>
+  </div>
+
+  <div class="rv-grid">
+    <aside class="rv-plate" aria-label="Google rating summary">
+      <div class="rv-top mono"><span><b>Fig. 04</b> — Google rating</span><span>Dec 2026</span></div>
+      <figure class="rg" aria-hidden="true">
+        <svg viewBox="-150 -132 300 244">
+          <path d="M-84.85 84.85A120 120 0 1 1 84.85 84.85" fill="none" stroke="#F4F2EC" stroke-opacity=".8" stroke-width="1.4" />
+          <g stroke="#F4F2EC" stroke-width="1"><line x1="-77.8" y1="77.8" x2="-66.5" y2="66.5" stroke-width="2.4"/><line x1="-84.8" y1="70.1" x2="-80.1" y2="66.3" stroke-opacity=".5"/><line x1="-91.0" y1="61.8" x2="-86.0" y2="58.5" stroke-opacity=".5"/><line x1="-96.4" y1="53.0" x2="-91.1" y2="50.1" stroke-opacity=".5"/><line x1="-101.0" y1="43.7" x2="-95.4" y2="41.3" stroke-opacity=".5"/><line x1="-104.6" y1="34.0" x2="-94.2" y2="30.6" stroke-width="1.6"/><line x1="-107.4" y1="24.0" x2="-101.5" y2="22.7" stroke-opacity=".5"/><line x1="-109.1" y1="13.8" x2="-103.2" y2="13.0" stroke-opacity=".5"/><line x1="-109.9" y1="3.5" x2="-103.9" y2="3.3" stroke-opacity=".5"/><line x1="-109.8" y1="-6.9" x2="-103.8" y2="-6.5" stroke-opacity=".5"/><line x1="-108.6" y1="-17.2" x2="-92.8" y2="-14.7" stroke-width="2.4"/><line x1="-106.5" y1="-27.4" x2="-100.7" y2="-25.9" stroke-opacity=".5"/><line x1="-103.5" y1="-37.3" x2="-97.9" y2="-35.2" stroke-opacity=".5"/><line x1="-99.5" y1="-46.8" x2="-94.1" y2="-44.3" stroke-opacity=".5"/><line x1="-94.7" y1="-56.0" x2="-89.5" y2="-52.9" stroke-opacity=".5"/><line x1="-89.0" y1="-64.7" x2="-80.1" y2="-58.2" stroke-width="1.6"/><line x1="-82.5" y1="-72.7" x2="-78.0" y2="-68.8" stroke-opacity=".5"/><line x1="-75.3" y1="-80.2" x2="-71.2" y2="-75.8" stroke-opacity=".5"/><line x1="-67.4" y1="-86.9" x2="-63.7" y2="-82.2" stroke-opacity=".5"/><line x1="-58.9" y1="-92.9" x2="-55.7" y2="-87.8" stroke-opacity=".5"/><line x1="-49.9" y1="-98.0" x2="-42.7" y2="-83.8" stroke-width="2.4"/><line x1="-40.5" y1="-102.3" x2="-38.3" y2="-96.7" stroke-opacity=".5"/><line x1="-30.7" y1="-105.6" x2="-29.0" y2="-99.9" stroke-opacity=".5"/><line x1="-20.6" y1="-108.1" x2="-19.5" y2="-102.2" stroke-opacity=".5"/><line x1="-10.4" y1="-109.5" x2="-9.8" y2="-103.5" stroke-opacity=".5"/><line x1="0" y1="-110" x2="0" y2="-99" stroke-width="1.6"/><line x1="10.4" y1="-109.5" x2="9.8" y2="-103.5" stroke-opacity=".5"/><line x1="20.6" y1="-108.1" x2="19.5" y2="-102.2" stroke-opacity=".5"/><line x1="30.7" y1="-105.6" x2="29.0" y2="-99.9" stroke-opacity=".5"/><line x1="40.5" y1="-102.3" x2="38.3" y2="-96.7" stroke-opacity=".5"/><line x1="49.9" y1="-98.0" x2="42.7" y2="-83.8" stroke-width="2.4"/><line x1="58.9" y1="-92.9" x2="55.7" y2="-87.8" stroke-opacity=".5"/><line x1="67.4" y1="-86.9" x2="63.7" y2="-82.2" stroke-opacity=".5"/><line x1="75.3" y1="-80.2" x2="71.2" y2="-75.8" stroke-opacity=".5"/><line x1="82.5" y1="-72.7" x2="78.0" y2="-68.8" stroke-opacity=".5"/><line x1="89.0" y1="-64.7" x2="80.1" y2="-58.2" stroke-width="1.6"/><line x1="94.7" y1="-56.0" x2="89.5" y2="-52.9" stroke-opacity=".5"/><line x1="99.5" y1="-46.8" x2="94.1" y2="-44.3" stroke-opacity=".5"/><line x1="103.5" y1="-37.3" x2="97.9" y2="-35.2" stroke-opacity=".5"/><line x1="106.5" y1="-27.4" x2="100.7" y2="-25.9" stroke-opacity=".5"/><line x1="108.6" y1="-17.2" x2="92.8" y2="-14.7" stroke-width="2.4"/><line x1="109.8" y1="-6.9" x2="103.8" y2="-6.5" stroke-opacity=".5"/><line x1="109.9" y1="3.5" x2="103.9" y2="3.3" stroke-opacity=".5"/><line x1="109.1" y1="13.8" x2="103.2" y2="13.0" stroke-opacity=".5"/><line x1="107.4" y1="24.0" x2="101.5" y2="22.7" stroke-opacity=".5"/><line x1="104.6" y1="34.0" x2="94.2" y2="30.6" stroke-width="1.6"/><line x1="101.0" y1="43.7" x2="95.4" y2="41.3" stroke-opacity=".5"/><line x1="96.4" y1="53.0" x2="91.1" y2="50.1" stroke-opacity=".5"/><line x1="91.0" y1="61.8" x2="86.0" y2="58.5" stroke-opacity=".5"/><line x1="84.8" y1="70.1" x2="80.1" y2="66.3" stroke-opacity=".5"/><line x1="77.8" y1="77.8" x2="66.5" y2="66.5" stroke-width="2.4"/></g>
+          <g fill="#F4F2EC" font-size="13" font-weight="500" text-anchor="middle"><text x="-94.8" y="99.8">0</text><text x="-132.4" y="-16">1</text><text x="-60.8" y="-114.4">2</text><text x="60.8" y="-114.4">3</text><text x="132.4" y="-16">4</text><text x="94.8" y="99.8" fill="#FF3326">5</text></g>
+          <path d="M-84.85 84.85A120 120 0 1 1 84.85 84.85" pathLength="100" stroke-dasharray="96 100" fill="none" stroke="#FF3326" stroke-width="3.5" />
+          <text class="rg-num" x="0" y="-24" text-anchor="middle" fill="#F4F2EC" font-size="68">4.8</text>
+          <text x="0" y="42" text-anchor="middle" fill="#F4F2EC" fill-opacity=".6" font-size="11" letter-spacing="2">OUT OF 5</text>
+          <text x="0" y="98" text-anchor="middle" fill="#FF3326" font-size="11" font-weight="600" letter-spacing="2.4">GOOGLE</text>
+          <line transform="rotate(124.2)" x1="0" y1="18" x2="0" y2="-100" stroke="#E61914" stroke-width="4" stroke-linecap="round" />
+          <circle r="11" fill="#E61914" /><circle r="4" fill="#15171A" />
+        </svg>
+      </figure>
+      <div class="rv-score mono">
+        <span class="stars s4" role="img" aria-label="Rated 4.8 out of 5"><svg viewBox="0 0 108 24" aria-hidden="true" focusable="false"><g class="st-on"><use href="#stp" /><use href="#stp" x="28" /><use href="#stp" x="56" /><use href="#stp" x="84" /></g></svg></span>
+        <span><b>4.8</b> / 5 · <b>148</b> Google reviews</span>
+      </div>
+      <a class="rv-fb mono" href="https://www.facebook.com/Plumbingbuffalo" target="_blank" rel="noopener"><span><b>100%</b> recommend on Facebook · <span class="nw">10 reviews</span></span><span class="ar" aria-hidden="true">↗</span></a>
+      <a class="btn-red rv-all" href="https://www.google.com/maps/place/Delta+P+Plumbing+Heating+and+Air+Conditioning+Inc/@42.9681379,-79.1310946,11z/data=!4m10!1m2!2m1!1sDelta+P+NY+Buffalo+NY!3m6!1s0x2d252c7dbc0d3533:0x70b682cbe7f16b03!8m2!3d42.9681379!4d-78.826224!15sChVEZWx0YSBQIE5ZIEJ1ZmZhbG8gTllaFyIVZGVsdGEgcCBueSBidWZmYWxvIG55kgEHcGx1bWJlcpoBRENpOURRVWxSUVVOdlpFTm9kSGxqUmpsdlQycHNlbGt6YUc5WmEzZzBXakpXVWxFeFpESk5NbWMxVGtWT1RscFlZeEFC4AEA-gEECCEQSA!16s%2Fg%2F11y6x81rgv?hl=en&amp;entry=ttu&amp;g_ep=EgoyMDI2MTIwOC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Read all 148 reviews <span aria-hidden="true">↗</span></a>
+    </aside>
+
+    <div class="rv-main">
+    <ol class="rv-list" aria-label="Google review excerpts">
+      <li class="rv">
+        <span class="rv-n">R01</span>
+        <figure class="rv-q">
+          <blockquote><p>“…I needed to replace a tankless water heater, and the entire process was seamless, efficient, and truly customer&#8209;focused. Their pricing was fair, the work was completed on time…”</p></blockquote>
+          <figcaption class="rv-by mono"><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 136 24" aria-hidden="true" focusable="false"><g class="st-on"><use href="#stp" /><use href="#stp" x="28" /><use href="#stp" x="56" /><use href="#stp" x="84" /><use href="#stp" x="112" /></g></svg></span><b>Muddasir G.</b><span>Google review · Jun 2026</span></figcaption>
+        </figure>
+        <span class="rv-t">Tankless water heater</span>
+      </li>
+      <li class="rv">
+        <span class="rv-n">R02</span>
+        <figure class="rv-q">
+          <blockquote><p>“…I was able to have them locate the issue, setup an excavation and complete the job within a day or two. Plumbing is back to normal and they even gave me a 5 year warranty on their work! Exceptional service at a good price…”</p></blockquote>
+          <figcaption class="rv-by mono"><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 136 24" aria-hidden="true" focusable="false"><g class="st-on"><use href="#stp" /><use href="#stp" x="28" /><use href="#stp" x="56" /><use href="#stp" x="84" /><use href="#stp" x="112" /></g></svg></span><b>Maleik B.</b><span>Google review · 2025</span></figcaption>
+        </figure>
+        <span class="rv-t">Excavation · 5&#8209;year warranty</span>
+      </li>
+      <li class="rv">
+        <span class="rv-n">R03</span>
+        <figure class="rv-q">
+          <blockquote><p>“We have used Delta P Plumbing on a number of commercial jobs. … They have been able to respond quickly in emergency situations. … Their estimates and billing are simple, accurate and transparent. …”</p></blockquote>
+          <figcaption class="rv-by mono"><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 136 24" aria-hidden="true" focusable="false"><g class="st-on"><use href="#stp" /><use href="#stp" x="28" /><use href="#stp" x="56" /><use href="#stp" x="84" /><use href="#stp" x="112" /></g></svg></span><b>Brett F.</b><span>Google review · Sep 2026</span></figcaption>
+        </figure>
+        <span class="rv-t">Commercial · emergencies</span>
+      </li>
+      <li class="rv">
+        <span class="rv-n">R04</span>
+        <figure class="rv-q">
+          <blockquote><p>“Delta P Plumbing did an excellent job replacing my broken sewer line. Hamza, who took care of the issue, was professional, knowledgeable, and went above and beyond to ensure everything was handled efficiently. …”</p></blockquote>
+          <figcaption class="rv-by mono"><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 136 24" aria-hidden="true" focusable="false"><g class="st-on"><use href="#stp" /><use href="#stp" x="28" /><use href="#stp" x="56" /><use href="#stp" x="84" /><use href="#stp" x="112" /></g></svg></span><b>Rifhaatul I.</b><span>Google review · 2024</span></figcaption>
+        </figure>
+        <span class="rv-t">Sewer line replacement</span>
+      </li>
+      <li class="rv">
+        <span class="rv-n">R05</span>
+        <figure class="rv-q">
+          <blockquote><p>“Service and communication were great! Solved our plumbing issues quickly and for a very reasonable price. Will definitely continue to use this company.”</p></blockquote>
+          <figcaption class="rv-by mono"><span class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 136 24" aria-hidden="true" focusable="false"><g class="st-on"><use href="#stp" /><use href="#stp" x="28" /><use href="#stp" x="56" /><use href="#stp" x="84" /><use href="#stp" x="112" /></g></svg></span><b>R L.</b><span>Google review · Aug 2026</span></figcaption>
+        </figure>
+        <span class="rv-t">Plumbing</span>
+      </li>
+    </ol>
+    <p class="rv-note">Excerpts quoted word for word from public Google reviews; “…” marks a cut. Reviewer names shortened to first name and last initial.</p>
+    </div>
+  </div>
+</section>
+
 <!-- ================= FAQ ================= -->
 <section class="sec" id="faq" aria-labelledby="faq-h" style="padding-top:0">
   <div class="faq-grid">
     <div class="faq-side">
-      <p class="kicker mono"><b>04</b> Plate IV — Field questions</p>
+      <p class="kicker mono"><b>05</b> Plate V — Field questions</p>
       <h2 class="disp" id="faq-h">Straight<br />answers.</h2>
       <p>What Buffalo homeowners and building managers ask before they call. Still unsure? The line is open 24 hours — <a href="tel:+17163085213">(716) 308-5213</a>.</p>
     </div>
@@ -977,7 +1128,7 @@
 
 <!-- ================= CLOSING POSTER ================= -->
 <section class="close" aria-labelledby="close-h">
-  <div class="close-top mono"><span>Plate V — Call sheet</span><span>Mon–Sun · 24 Hours · 365 days</span></div>
+  <div class="close-top mono"><span>Plate VI — Call sheet</span><span>Mon–Sun · 24 Hours · 365 days</span></div>
   <div class="close-main">
     <h2 class="disp" id="close-h">Burst pipe at 3&nbsp;a.m.?<br /><span class="k">No heat on a&nbsp;Sunday?</span></h2>
     <a class="close-tel" href="tel:+17163085213">(716) 308-5213</a>

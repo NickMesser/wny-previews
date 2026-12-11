@@ -376,7 +376,57 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.01em
 .lrow-detail .tags li::before{content:"— ";color:var(--copper)}
 .lrow-detail .btn{min-height:44px;margin:0 6px 6px 0}
 
-/* ---------- 03 STORY SPREAD ---------- */
+/* ---------- stars (shared: cover proof line + reviews) ---------- */
+.stars{display:inline-block;flex:none;line-height:0;width:76px}
+.stars svg{display:block;width:100%;height:auto;overflow:visible}
+.stars use{fill:var(--copper);stroke:var(--copper);stroke-width:1.1;stroke-linejoin:round}
+.stars use.part{fill:url(#star-part)}
+
+/* cover proof line */
+.cover-proof{display:inline-flex;align-items:center;gap:12px;margin-top:8px;min-height:44px;text-decoration:none;font-size:14.5px;color:var(--ink-soft)}
+.cover-proof .stars{width:82px}
+.cover-proof .cp-t{border-bottom:1px solid var(--copper);padding-bottom:1px;transition:color .2s var(--ease)}
+.cover-proof b{color:var(--ink);font-weight:700}
+.cover-proof:hover .cp-t,.cover-proof:hover b{color:var(--copper-dk)}
+.cover-proof + .cover-facts{margin-top:12px}
+
+/* ---------- 03 WORD OF MOUTH (Google reviews) ---------- */
+.reviews{background:var(--paper)}
+.rv-lead{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:start;padding-bottom:clamp(40px,4.4vw,60px)}
+.rv-k{color:var(--copper);margin:0 0 14px}
+.rv-num{font-family:var(--serif);font-size:clamp(104px,9.4vw,136px);line-height:.78;letter-spacing:-.035em;margin:0 0 18px -.04em;color:var(--ink)}
+.rv-fig-side .stars{width:128px}
+.rv-out{margin:10px 0 0;color:var(--muted);font-size:10.5px}
+.rv-count{margin:18px 0 0;padding-top:14px;border-top:1px solid var(--rule-strong);font-family:var(--serif);font-size:28px;line-height:1.05;color:var(--ink)}
+.rv-count b{font-weight:400;font-style:italic;color:var(--copper)}
+.rv-score .tlink{display:inline-block;margin-top:16px}
+.rv-feature{margin:0;padding-top:4px}
+.rv-feature blockquote{margin:0;max-width:21em;font-family:var(--serif);font-size:clamp(32px,3.5vw,52px);line-height:1.08;letter-spacing:-.008em;color:var(--ink)}
+.rv-feature blockquote p{margin:0;text-wrap:pretty}
+.rv-feature blockquote p::before{content:"“";color:var(--copper);margin-left:-.42em;padding-right:.02em}
+.rv-feature blockquote p::after{content:"”";color:var(--copper)}
+.rv-feature figcaption{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;margin-top:clamp(20px,2.4vw,30px);padding-top:16px;border-top:1px solid var(--copper)}
+.who{font-weight:600;font-size:15px;color:var(--ink);line-height:1.3}
+.rv-meta{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);line-height:1.5}
+.rv-tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-left:auto}
+.rv-tag::before{content:"— ";color:var(--copper)}
+
+.letters{list-style:none;margin:0;padding:clamp(28px,3vw,40px) 0 0;border-top:1px solid var(--ink);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,2.6vw,40px)}
+.letter,.letter figure{display:flex;flex-direction:column}
+.letter figure{margin:0;flex:1}
+.letter-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:9px;margin-bottom:16px;border-bottom:1px solid var(--copper)}
+.letter-head .mono{font-size:10.5px;color:var(--ink-soft);letter-spacing:.12em;text-align:right}
+.letter blockquote{margin:0 0 22px;font-family:var(--serif);font-size:23px;line-height:1.26;color:var(--ink)}
+.letter blockquote p{margin:0;text-wrap:pretty}
+.letter blockquote p::before{content:"“";color:var(--copper)}
+.letter blockquote p::after{content:"”";color:var(--copper)}
+.letter figcaption{margin-top:auto;padding-top:12px;border-top:1px solid var(--rule-strong);display:flex;flex-direction:column;gap:1px}
+
+.rv-foot{display:flex;justify-content:space-between;align-items:center;gap:16px 28px;flex-wrap:wrap;margin-top:clamp(40px,4.4vw,60px);padding-top:20px;border-top:1px solid var(--ink)}
+.rv-foot .mono{margin:0;color:var(--muted);font-size:10.5px}
+.rv-foot-act{display:flex;align-items:center;flex-wrap:wrap;gap:14px 28px}
+
+/* ---------- 04 STORY SPREAD ---------- */
 .story{border-top:1px solid var(--ink)}
 .spread{display:grid;grid-template-columns:minmax(0,1.05fr) 1px minmax(0,1fr);gap:clamp(28px,4.5vw,72px)}
 .spread .gutterline{background:var(--rule-strong)}
@@ -400,7 +450,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;margin:0;letter-spacing:-.01em
 .tlink{font-weight:600;text-decoration:none;border-bottom:1px solid var(--copper);padding-bottom:2px;font-size:15px;white-space:nowrap}
 .tlink:hover{color:var(--copper-dk)}
 
-/* ---------- 04 FAQ ---------- */
+/* ---------- 05 FAQ ---------- */
 .faq{background:var(--paper)}
 .faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(28px,5vw,88px);align-items:start}
 .faq-intro{position:sticky;top:132px}
@@ -507,6 +557,7 @@ body.drawer-open{overflow:hidden}
   .faq-grid{grid-template-columns:1fr}
   .faq-intro{position:static}
   .poster-mark{display:none}
+  .letters{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:clamp(36px,4vw,48px)}
 }
 @media (max-width:820px){
   body{font-size:16px}
@@ -549,6 +600,21 @@ body.drawer-open{overflow:hidden}
   .address-card .links{align-items:flex-start;flex-direction:row;flex-wrap:wrap;gap:18px}
   .faq-list summary{grid-template-columns:38px minmax(0,1fr) 38px;gap:10px;padding:20px 0}
   .faq-list .a{padding:0 0 22px 48px}
+  .rv-lead{grid-template-columns:1fr;gap:34px}
+  .rv-score{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:20px;align-items:end}
+  .rv-k{grid-column:1/-1}
+  .rv-fig{display:contents}
+  .rv-num{font-size:104px;margin-bottom:0}
+  .rv-fig-side{padding-bottom:4px}
+  .rv-fig-side .stars{width:116px}
+  .rv-count{grid-column:1/-1;font-size:26px;margin-top:20px}
+  .rv-score .tlink{grid-column:1/-1;justify-self:start}
+  .rv-feature blockquote{font-size:31px;line-height:1.1}
+  .rv-feature blockquote p::before{margin-left:0}
+  .rv-tag{margin-left:0;flex-basis:100%}
+  .letters{grid-template-columns:1fr;row-gap:40px}
+  .letter blockquote{font-size:22px}
+  .rv-foot{flex-direction:column;align-items:flex-start}
   .poster-addr{margin-left:0;text-align:left;width:100%}
   .poster-top{flex-direction:column;gap:6px}
   .foot .wrap{grid-template-columns:1fr;gap:16px}
@@ -582,6 +648,9 @@ body.drawer-open{overflow:hidden}
       <feFuncB type="table" tableValues="0.180 0.949"/>
     </feComponentTransfer>
   </filter>
+  <!-- review stars: one glyph. 4.9 average = four full stars + a fifth filled to 90% of its area (fill edge at 73.9% of its width) -->
+  <symbol id="star" viewBox="0 0 20 20"><path d="M10 1 L12.23 7.53 L19.13 7.63 L13.61 11.77 L15.64 18.37 L10 14.4 L4.36 18.37 L6.39 11.77 L0.87 7.63 L7.77 7.53 Z"/></symbol>
+  <linearGradient id="star-part"><stop offset=".739" stop-color="#B85D2B"/><stop offset=".739" stop-color="#B85D2B" stop-opacity=".14"/></linearGradient>
 </svg>
 
 <div class="dateline" aria-hidden="true">
@@ -598,6 +667,7 @@ body.drawer-open{overflow:hidden}
     <nav class="mast-nav" aria-label="Primary">
       <a href="#storm-test">The Storm Test</a>
       <a href="#work">Services</a>
+      <a href="#reviews">Reviews</a>
       <a href="#story">Our Story</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -628,6 +698,10 @@ body.drawer-open{overflow:hidden}
           <a class="btn btn-copper" href="tel:+17166621678">Call (716) 662-1678</a>
           <button class="btn btn-line" type="button" data-drawer>Request Estimate <span class="arr" aria-hidden="true">→</span></button>
         </div>
+        <a class="cover-proof" href="https://www.google.com/maps/search/Purtill+Plumbing+Orchard+Park+NY?hl=en" target="_blank" rel="noopener">
+          <span class="stars" role="img" aria-label="Rated 4.9 out of 5"><svg viewBox="0 0 116 20" aria-hidden="true" focusable="false"><use href="#star" width="20" height="20"/><use href="#star" x="24" width="20" height="20"/><use href="#star" x="48" width="20" height="20"/><use href="#star" x="72" width="20" height="20"/><use href="#star" x="96" width="20" height="20" class="part"/></svg></span>
+          <span class="cp-t"><b>4.9</b> on Google · 65 reviews</span>
+        </a>
         <dl class="cover-facts">
           <div><dt>Shop</dt><dd>Orchard Park, NY</dd></div>
           <div><dt>Serving</dt><dd>Buffalo · Amherst · WNY</dd></div>
@@ -999,12 +1073,99 @@ body.drawer-open{overflow:hidden}
   </div>
 </section>
 
-<!-- ============ 03 STORY ============ -->
+<!-- ============ 03 WORD OF MOUTH (Google reviews, quoted verbatim; excerpts marked …) ============ -->
+<section class="sec reviews" id="reviews" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <div class="sec-no"><b>No. 03</b>Word of Mouth</div>
+      <div><h2 id="reviews-title">Don’t take <em>our word</em> for it.</h2></div>
+      <p class="dek">Purtill Plumbing holds a 4.9 rating across 65 reviews on Google. Here are five of them, in the reviewers’ own words.</p>
+    </header>
+
+    <div class="rv-lead">
+      <div class="rv-score">
+        <p class="mono rv-k">Google rating</p>
+        <div class="rv-fig">
+          <p class="rv-num">4.9</p>
+          <div class="rv-fig-side">
+            <span class="stars" role="img" aria-label="Rated 4.9 out of 5"><svg viewBox="0 0 116 20" aria-hidden="true" focusable="false"><use href="#star" width="20" height="20"/><use href="#star" x="24" width="20" height="20"/><use href="#star" x="48" width="20" height="20"/><use href="#star" x="72" width="20" height="20"/><use href="#star" x="96" width="20" height="20" class="part"/></svg></span>
+            <p class="mono rv-out">Out of 5</p>
+          </div>
+        </div>
+        <p class="rv-count"><b>65</b> reviews on Google</p>
+        <a class="tlink" href="https://www.google.com/maps/search/Purtill+Plumbing+Orchard+Park+NY?hl=en" target="_blank" rel="noopener">Read all reviews ↗</a>
+      </div>
+
+      <figure class="rv-feature">
+        <blockquote><p>…This spring they came out to our home right away in the evening to help with an emergency situation. … Their service is exemplary. I recommend them highly.</p></blockquote>
+        <figcaption>
+          <span class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 116 20" aria-hidden="true" focusable="false"><use href="#star" width="20" height="20"/><use href="#star" x="24" width="20" height="20"/><use href="#star" x="48" width="20" height="20"/><use href="#star" x="72" width="20" height="20"/><use href="#star" x="96" width="20" height="20"/></svg></span>
+          <span class="who">David P.</span>
+          <span class="rv-meta">Google review · Sep 2026</span>
+          <span class="rv-tag">Evening emergency</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <ul class="letters" aria-label="More Google reviews">
+      <li class="letter">
+        <figure>
+          <div class="letter-head">
+            <span class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 116 20" aria-hidden="true" focusable="false"><use href="#star" width="20" height="20"/><use href="#star" x="24" width="20" height="20"/><use href="#star" x="48" width="20" height="20"/><use href="#star" x="72" width="20" height="20"/><use href="#star" x="96" width="20" height="20"/></svg></span>
+            <span class="mono">Main sewer pipe</span>
+          </div>
+          <blockquote><p>…They replaced our main sewer pipe in Hamburg quickly and did an excellent job. Jon&nbsp;K. really knows what he’s doing and his work was top-notch. Friendly, professional… left everything clean.</p></blockquote>
+          <figcaption><span class="who">Amanda Z.</span><span class="rv-meta">Google review · Jul 2026</span></figcaption>
+        </figure>
+      </li>
+      <li class="letter">
+        <figure>
+          <div class="letter-head">
+            <span class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 116 20" aria-hidden="true" focusable="false"><use href="#star" width="20" height="20"/><use href="#star" x="24" width="20" height="20"/><use href="#star" x="48" width="20" height="20"/><use href="#star" x="72" width="20" height="20"/><use href="#star" x="96" width="20" height="20"/></svg></span>
+            <span class="mono">Shower drain</span>
+          </div>
+          <blockquote><p>…They fixed our problem the same day they came, and our drain is working like new! The crew was very friendly and explained what was going on to us after they finished. …</p></blockquote>
+          <figcaption><span class="who">Carolyn C.</span><span class="rv-meta">Google review · Nov 2026</span></figcaption>
+        </figure>
+      </li>
+      <li class="letter">
+        <figure>
+          <div class="letter-head">
+            <span class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 116 20" aria-hidden="true" focusable="false"><use href="#star" width="20" height="20"/><use href="#star" x="24" width="20" height="20"/><use href="#star" x="48" width="20" height="20"/><use href="#star" x="72" width="20" height="20"/><use href="#star" x="96" width="20" height="20"/></svg></span>
+            <span class="mono">Snaking · ~40 ft</span>
+          </div>
+          <blockquote><p>Jason did an amazing job. The service was so good and their approach to business is clean. They quoted me the price before they came. …</p></blockquote>
+          <figcaption><span class="who">Freddie R.</span><span class="rv-meta">Google review · Nov 2026</span></figcaption>
+        </figure>
+      </li>
+      <li class="letter">
+        <figure>
+          <div class="letter-head">
+            <span class="stars" role="img" aria-label="Rated 5 out of 5"><svg viewBox="0 0 116 20" aria-hidden="true" focusable="false"><use href="#star" width="20" height="20"/><use href="#star" x="24" width="20" height="20"/><use href="#star" x="48" width="20" height="20"/><use href="#star" x="72" width="20" height="20"/><use href="#star" x="96" width="20" height="20"/></svg></span>
+            <span class="mono">Advice by phone</span>
+          </div>
+          <blockquote><p>…how helpful Sean was. He took the time to troubleshoot the problem with me over the phone, answered all of my questions, and offered some great advice without trying to pressure me into using their services. …</p></blockquote>
+          <figcaption><span class="who">Dylan R.</span><span class="rv-meta">Google review · Oct 2026</span></figcaption>
+        </figure>
+      </li>
+    </ul>
+
+    <div class="rv-foot">
+      <p class="mono">Excerpts quoted as written · Google Maps listing, Dec 2026</p>
+      <div class="rv-foot-act">
+        <a class="tlink" href="tel:+17166621678">Call (716) 662-1678</a>
+        <button class="btn btn-ink" type="button" data-drawer>Request an estimate <span class="arr" aria-hidden="true">→</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 STORY ============ -->
 <section class="sec story" id="story" aria-labelledby="story-title">
   <div class="wrap">
     <div class="spread">
       <div>
-        <p class="story-kicker mono">No. 03 — Orchard Park, New York</p>
+        <p class="story-kicker mono">No. 04 — Orchard Park, New York</p>
         <h2 id="story-title">A family trade on <em>North Buffalo Street.</em></h2>
         <div class="story-body">
           <p>Since 2010, Purtill Plumbing has established itself as trusted plumbers in the Buffalo area, offering general plumbing from new construction to sump pump failures.</p>
@@ -1057,12 +1218,12 @@ body.drawer-open{overflow:hidden}
   </div>
 </section>
 
-<!-- ============ 04 FAQ ============ -->
+<!-- ============ 05 FAQ ============ -->
 <section class="sec faq" id="faq" aria-labelledby="faq-title">
   <div class="wrap">
     <div class="faq-grid">
       <div class="faq-intro">
-        <div class="sec-no"><b>No. 04</b>Questions</div>
+        <div class="sec-no"><b>No. 05</b>Questions</div>
         <h2 id="faq-title">Asked in <em>Western New York</em> basements.</h2>
         <p>Straight answers about sump pumps, emergencies, water heaters, sewer and gas lines — and where Purtill works.</p>
         <button class="btn btn-line" type="button" data-drawer>Ask your own question <span class="arr" aria-hidden="true">→</span></button>
